@@ -1,0 +1,41 @@
+{
+  "title": "Awesome Agentic Robotics",
+  "short": "",
+  "tagline": "Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy.",
+  "owner": "SajjadPSavoji",
+  "canon": "awesome-agentic-robotics",
+  "mirror": "awesome-coding-agents-for-robot-control",
+  "intro": "Robot control by frontier coding or agentic models that write code, call perception and skill APIs, and use in-context feedback, instead of a dedicated trained visuomotor policy. It is framed as a paradigm shift from per-task policy learning. The term took off with [Envisioning Agentic Robotics: A New Era of Robotic Systems](https://arxiv.org/abs/2611.18359). This list tracks the papers, code, benchmarks and critiques that follow. It is rebuilt from [`data/entries.json`](data/entries.json).",
+  "scope": "Entries need to be about agentic robotics or direct groundwork for it.",
+  "updated": "daily",
+  "year": 2026,
+  "author": "Pakdamansavoji, Sajjad",
+  "related": [
+    [
+      "soraw-ai/Awesome-Robotics-And-Agentics-Work",
+      "https://github.com/soraw-ai/Awesome-Robotics-And-Agentics-Work",
+      "39 stars"
+    ],
+    [
+      "YanjieZe/awesome-agentic-robotics",
+      "https://github.com/YanjieZe/awesome-agentic-robotics",
+      "35 stars"
+    ],
+    [
+      "w-xb/awesome-agentic-robotics",
+      "https://github.com/w-xb/awesome-agentic-robotics",
+      "32 stars"
+    ],
+    [
+      "jiaming-ai/awesome-agentic-robotics",
+      "https://github.com/jiaming-ai/awesome-agentic-robotics",
+      "9 stars"
+    ],
+    [
+      "XinrunXu/awesome-agentic-robotics-papers",
+      "https://github.com/XinrunXu/awesome-agentic-robotics-papers",
+      "3 stars"
+    ]
+  ],
+  "survey": null
+}

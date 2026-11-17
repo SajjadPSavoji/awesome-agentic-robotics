@@ -1,0 +1,46 @@
+[
+  {
+    "id": "foundations",
+    "title": "Position & Foundations",
+    "emoji": "🧭",
+    "blurb": "Paradigm papers and surveys.",
+    "children": []
+  },
+  {
+    "id": "methods",
+    "title": "Methods",
+    "emoji": "🛠️",
+    "blurb": "Code-as-policy, in-context and harnessed control.",
+    "children": [
+      {
+        "id": "icl",
+        "title": "In-Context Manipulation"
+      },
+      {
+        "id": "force",
+        "title": "Force & Physics Grounding"
+      }
+    ]
+  },
+  {
+    "id": "bench",
+    "title": "Benchmarks",
+    "emoji": "📏",
+    "blurb": "Evaluating agents on embodied tasks.",
+    "children": []
+  },
+  {
+    "id": "data",
+    "title": "Data & Environments",
+    "emoji": "🌍",
+    "blurb": "Resources for agentic robots.",
+    "children": []
+  },
+  {
+    "id": "vs",
+    "title": "Agents vs Trained Policies",
+    "emoji": "⚖️",
+    "blurb": "Head-to-head studies.",
+    "children": []
+  }
+]
