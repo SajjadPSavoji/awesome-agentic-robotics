@@ -2050,5 +2050,23 @@
     "repo": "penn-pal-lab/maestro",
     "summary": "A VLM writes code that integrates perception, spatial reasoning, control and image-editing tools to control a Franka arm on the DROID platform from natural-language instructions, with execution results fed back to the VLM for replanning. Needs no robot demonstrations or training.",
     "added": "2026-11-17"
+  },
+  {
+    "id": "interactvla",
+    "title": "InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation",
+    "authors": "LingwuPro",
+    "date": "2026-11-17",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "paper": "https://openreview.net/forum?id=ytXuX6Zm6J",
+      "project": "https://lingwupro.github.io/InteractVLA/",
+      "code": "https://github.com/LingwuPro/InteractVLA"
+    },
+    "repo": "LingwuPro/InteractVLA",
+    "summary": "Turns a frozen VLA policy into a tool for an agent. The agent specifies an end-effector target, and test-time geometric guidance steers the policy in its native action space. The agent inspects the resulting action chunk, then revises or executes it. Code includes PyTorch and JAX backends. Evaluated on LIBERO-Plus against standalone VLAs and agent baselines.",
+    "added": "2026-11-17"
   }
 ]
