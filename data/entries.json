@@ -2068,5 +2068,22 @@
     "repo": "LingwuPro/InteractVLA",
     "summary": "Turns a frozen VLA policy into a tool for an agent. The agent specifies an end-effector target, and test-time geometric guidance steers the policy in its native action space. The agent inspects the resulting action chunk, then revises or executes it. Code includes PyTorch and JAX backends. Evaluated on LIBERO-Plus against standalone VLAs and agent baselines.",
     "added": "2026-11-17"
+  },
+  {
+    "id": "dailybrick",
+    "title": "DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions",
+    "authors": "Hang Zhang, Qijian Tian, Yuan Xie, Xuhong Wang, et al.",
+    "org": "East China Normal University; Shanghai Jiaotong University",
+    "date": "2026-11-17",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.22132",
+      "project": "https://SpatialAgent.github.io/DailyBrick/"
+    },
+    "summary": "Multi-stage agentic system that has LLMs write programs building LEGO models from user requests. A versioned construction SDK compiles decisions into operations, and a Meta-Reviewer agent replays and verifies the output and routes failures to repairs. Reports better results than recent agentic systems and demonstrates robot assembly from the instructions.",
+    "added": "2026-11-17"
   }
 ]
