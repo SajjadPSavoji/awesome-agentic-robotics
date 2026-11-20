@@ -2119,5 +2119,86 @@
     "repo": "ghadinehme/RoboBuilder",
     "summary": "Benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a 3D-printed part. Designs passing in simulation are built and tested physically. Four frontier coding agents, ten obstacles: 66% of simulated passes hold in the real world; shown a video of a real failure, agents remove 72% of level-1 and level-2 failures.",
     "added": "2026-11-19"
+  },
+  {
+    "id": "mind2act-world",
+    "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
+    "authors": "Yuzhi Huang, Jie Wu, Fanding Huang, Junchao Lin, et al.",
+    "date": "2026-11-19",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.26444",
+      "code": "https://github.com/Mind2Act/Mind2Act_World"
+    },
+    "repo": "Mind2Act/Mind2Act_World",
+    "summary": "Benchmark of 30 simulated manipulation tasks in five domains, split into Mind, Act and Mind2Act views, with a diagnosis harness. Evaluates multimodal agents, VLAs and world-action models. The strongest agent succeeds in 52.7% of Mind and 39.0% of Act episodes but only 12.0% of Mind2Act episodes.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "lab-automation-evals",
+    "title": "di-omics/lab-automation-evals",
+    "authors": "di-omics",
+    "date": "2026-11-20",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/di-omics/lab-automation-evals"
+    },
+    "repo": "di-omics/lab-automation-evals",
+    "summary": "Six evaluation tasks for AI agents on liquid handling. In three tasks the agent writes a robot plan that a simulated liquid handler runs and a grader checks, with scripted controls and a plate-reader grader. One blind run per task by Claude Opus 5.5 passed 6 of 6.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "cracking-mobile-manipulation",
+    "title": "Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System",
+    "authors": "PKU-VaLuE-Lab",
+    "date": "2026-10-21",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation"
+    },
+    "repo": "PKU-VaLuE-Lab/Cracking-Mobile-Manipulation",
+    "summary": "Failure diagnosis of long-horizon mobile manipulation on RoboCasa365. A pretrained subtask VLA reaches 80% on atomic tasks, while an agentic system built on it succeeds on 19%. Adding in-context planning guidance, visual memory and geometric adjustment raises success from 19.0% to 47.0%. Code not yet released.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "robosmith",
+    "title": "RoboSmith",
+    "authors": "ZJLi2013",
+    "date": "2026-11-19",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ZJLi2013/RoboSmith"
+    },
+    "repo": "ZJLi2013/RoboSmith",
+    "summary": "Turns a scene into simulated exam tasks for agentic robots and VLAs, with a success test hidden from the system under test and contact monitoring, on AMD ROCm. The built-in Franka pick-and-place pipeline is certified 10/10 on die and mug and 9/10 on block in the open-table scene. One external LLM agent certified on that task.",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "roboagentlab-awesome-agentic-robotics",
+    "title": "RoboAgentLab/awesome-agentic-robotics",
+    "authors": "RoboAgentLab",
+    "date": "2026-11-18",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/RoboAgentLab/awesome-agentic-robotics"
+    },
+    "repo": "RoboAgentLab/awesome-agentic-robotics",
+    "summary": "Curated list of agentic robotics research, benchmarks and open resources. Works are grouped by what the agent does: Act (policy), Build (infrastructure) and Evolve (self-improvement). Accompanies a forthcoming paper on a unified framework and platform.",
+    "added": "2026-11-20"
   }
 ]
