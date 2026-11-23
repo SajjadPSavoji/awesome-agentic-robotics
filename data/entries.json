@@ -2200,5 +2200,102 @@
     "repo": "RoboAgentLab/awesome-agentic-robotics",
     "summary": "Curated list of agentic robotics research, benchmarks and open resources. Works are grouped by what the agent does: Act (policy), Build (infrastructure) and Evolve (self-improvement). Accompanies a forthcoming paper on a unified framework and platform.",
     "added": "2026-11-20"
+  },
+  {
+    "id": "embodied-harness",
+    "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+    "authors": "Zhenxuan Fan, Zhuoya Wang, Yuqian Yuan, Wenqiao Zhang, et al.",
+    "org": "Zhejiang University",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27689"
+    },
+    "summary": "Dual-agent framework in which an Actor controls the robot through a control interface and a Reflector turns execution evidence into reusable guidance, with hierarchical memory and no parameter updates. Success rates are 82.4%, 76.7% and 94.4% on RoboTwin 2.0, RoboSPA and RMBench, and 96.7% on three real-world tasks.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "gamma-scape",
+    "title": "$γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence",
+    "authors": "Xiaotao Zhang, Lin Qian, Hao Zhang, Xuanrui Cui, et al.",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27306"
+    },
+    "summary": "Simulation and benchmark platform where agents compose motion tools and learned skills for navigation-plus-manipulation tasks. BenchForge builds task instances with reference programs and goal evaluators, and an agentic collection harness records contact-rich demonstrations. Benchmarks representative agent systems and demonstrates trace-informed program revision.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "tripwire",
+    "title": "Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance",
+    "authors": "Sunli Chen, Yun Zong, Qinhong Zhou, Xiaowen Qiu, et al.",
+    "date": "2026-11-20",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.27182"
+    },
+    "summary": "TRIP is a training-free harness in which the agent writes stateful Python tripwires that run alongside a VLA or world action model and return control when fired. On RoboHD (168 RoboCasa365 scenes), safety rises from 61.3% to 81.3% versus a turn-based harness, with task success 38.7% vs. 31.0%. Real-robot tests included.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "tactile-grasp-agent",
+    "title": "Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation",
+    "authors": "jhyeong687",
+    "date": "2026-11-22",
+    "venue": "GitHub",
+    "category": "force",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jhyeong687/tactile-grasp-agent"
+    },
+    "repo": "jhyeong687/tactile-grasp-agent",
+    "summary": "SO-ARM101 with PaXini tactile sensing and MuJoCo pilots where an LLM agent decides whether to regrasp or skip and generates placement waypoints. Reports 33/36 successes for the agent versus 34/36 for a previous rule on three new shell geometries, and 7/8 for a force rule versus 6/8 for the agent on a conveyor pilot.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "cap-x",
+    "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
+    "authors": "Max Fu, Justin Yu, Karim El-Refai, Ethan Kou, et al.",
+    "org": "NVIDIA, UC Berkeley, Stanford University, Carnegie Mellon University",
+    "date": "2026-03-25",
+    "venue": "ICML 2026",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2603.22435",
+      "project": "https://capgym.github.io/",
+      "code": "https://github.com/capgym/cap-x"
+    },
+    "repo": "capgym/cap-x",
+    "summary": "Open framework with CaP-Gym (39 tasks across Robosuite, LIBERO-PRO and BEHAVIOR) where agents control robots by generating Python, CaP-Bench (8 tiers, single- and multi-turn), the training-free CaP-Agent0, and CaP-RL, which post-trains the coding model with GRPO.",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "awesome-agentic-robotics-survey",
+    "title": "jiaming-ai/awesome-agentic-robotics",
+    "authors": "Jiaming Wang, Yuhua Jiang, Zhengcheng Shen, Harold Soh",
+    "date": "2026-10-07",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jiaming-ai/awesome-agentic-robotics"
+    },
+    "repo": "jiaming-ai/awesome-agentic-robotics",
+    "summary": "Companion repository for the survey \"A Survey of Agentic Robotics: Toward Continual Self-Improvement\". Organizes foundation-model agent systems by where the model participates (task orchestration, motion generation, fixed-procedure and agent-directed improvement), with a paper list, benchmarks and open challenges.",
+    "added": "2026-11-23"
   }
 ]
