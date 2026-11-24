@@ -2412,5 +2412,21 @@
     "repo": "showlab/RUIBench",
     "summary": "Introduces RUIBench (30 manipulation tasks in five suites) and RUIKit, which crosses six action abstractions with two interaction forms into 13 interfaces. In simulation, changing only the interface shifts a frontier agent's success from 45% to 81%, and a fine-tuned 4B model's from 13% to 47%.",
     "added": "2026-11-24"
+  },
+  {
+    "id": "datawhalechina-agentic-robotics",
+    "title": "机器人智能体:原理、仿真与实战",
+    "authors": "datawhalechina",
+    "date": "2026-11-22",
+    "venue": "GitHub",
+    "category": "foundations",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/datawhalechina/agentic-robotics"
+    },
+    "repo": "datawhalechina/agentic-robotics",
+    "summary": "Open tutorial on how LLM agents command robots through tools. The 13 theory chapters cover capability interfaces, orchestration, monitoring and recovery, memory, skills, evaluation, and agent-driven policy training, data collection and simulation. Simulation and real-robot parts are still under construction (Alpha).",
+    "added": "2026-11-24"
   }
 ]
