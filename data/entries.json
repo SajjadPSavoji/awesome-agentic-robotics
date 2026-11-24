@@ -2114,7 +2114,8 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2611.23855",
-      "project": "https://ghadinehme.com/robobuilder.github.io/"
+      "project": "https://ghadinehme.com/robobuilder.github.io/",
+      "code": "https://github.com/ghadinehme/RoboBuilder"
     },
     "repo": "ghadinehme/RoboBuilder",
     "summary": "Benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a 3D-printed part. Designs passing in simulation are built and tested physically. Four frontier coding agents, ten obstacles: 66% of simulated passes hold in the real world; shown a video of a real failure, agents remove 72% of level-1 and level-2 failures.",
