@@ -2298,5 +2298,119 @@
     "repo": "jiaming-ai/awesome-agentic-robotics",
     "summary": "Companion repository for the survey \"A Survey of Agentic Robotics: Toward Continual Self-Improvement\". Organizes foundation-model agent systems by where the model participates (task orchestration, motion generation, fixed-procedure and agent-directed improvement), with a paper list, benchmarks and open challenges.",
     "added": "2026-11-23"
+  },
+  {
+    "id": "robouniverse-10k",
+    "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
+    "authors": "Jinkun Liu, Yingze Wang, Situ Wang, Deyao Hong, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "dataset",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31002",
+      "project": "https://lab.einsia.ai/robo-universe/"
+    },
+    "summary": "Introduces 10,807 resettable, verifiable physics environments built from real-world videos via a Real2Sim pipeline, with a Harbor-compatible harness. Across 11 models on a 500-task held-out benchmark, frontier models reach 85.8% success and open-source models 2.6% to 10.0%. Fine-tuning Qwen3.6-35B-A3B raises success from 0.8% to 21.2%.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "robo-mopd",
+    "title": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
+    "authors": "Xinxin Liu, Anh Dao, Wenrui Bao, Rafid Ahmed, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30997"
+    },
+    "summary": "Introduces Robo-MOPD, which trains one student planner on closed-loop simulation rollouts under token-level supervision from frozen specialists. It is compared with weight merging, off-policy SFT and multi-domain online RL. A 9B planner reaches 72.9% on LIBERO-PRO and 44.8% on RoboCasa365 (58.9% average).",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "acap",
+    "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+    "authors": "Zexin He, Rui Li, Yushi Lan, Chengkai Jin, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31205",
+      "project": "https://projects.zxhezexin.com/acap"
+    },
+    "summary": "Organizes one robot as a team of persistent coding agents, each controlling a group such as an arm or torso, coordinated by a hyper-agent. Across 72 real-world rollouts in 25 task/platform settings, it reduces task-balanced time cost by 28.2% versus a single-agent Direct Policy. Releases a real-world rollout dataset.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "embo-harness",
+    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "authors": "Xiao-Ming Wu, Kang Liao, Yuexiao Ma, Taolin Zhang, et al.",
+    "org": "S-Lab, Nanyang Technological University",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31201",
+      "project": "https://dravenalg.github.io/projects/Embo-Harness/",
+      "code": "https://github.com/DravenALG/Embo-Harness"
+    },
+    "repo": "DravenALG/Embo-Harness",
+    "summary": "Studies four components of the robotic agentic loop (prompting, planning, action execution, tool use) and distills six findings into a recipe. On RoboLab-120 it achieves 83.3% success, 26.2 percentage points above the strongest reported baseline, and succeeds in 15 of 20 zero-shot real-world trials.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "real2worlds2real",
+    "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+    "authors": "Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31098"
+    },
+    "summary": "A tool-orchestration harness in which an agent builds digital twins and digital cousins from limited visual observations, then coordinates data generation, policy learning and refinement from rollout feedback. Validated procedures are distilled into reusable skills. Reports real-world policy transfer and improved world-building efficiency with skill reuse.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "contact-harness",
+    "title": "Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation",
+    "authors": "Shilin Shan, Yuxuan Hu, Chuhao Zhou, Yimeng Dong, et al.",
+    "date": "2026-11-22",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.29377"
+    },
+    "summary": "Uses reusable optimized skills to guide a VLM agent in assessing contact state from force and tactile feedback, with compliant execution. No fine-tuning or demonstrations. Reaches 90.7% full-insertion rate across 15 connector types on real robots, and 96.7% on six simulated tasks versus at most 68.3% for fine-tuned VLA baselines.",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "ruibench",
+    "title": "RUIBench: What Makes a Good Robot-Use Interface?",
+    "authors": "Yanzhe Chen, Zhijun Cao, Zechen Bai, Wenzheng Zeng, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31115",
+      "project": "https://showlab.github.io/RUIBench",
+      "code": "https://github.com/showlab/RUIBench"
+    },
+    "repo": "showlab/RUIBench",
+    "summary": "Introduces RUIBench (30 manipulation tasks in five suites) and RUIKit, which crosses six action abstractions with two interaction forms into 13 interfaces. In simulation, changing only the interface shifts a frontier agent's success from 45% to 81%, and a fine-tuned 4B model's from 13% to 47%.",
+    "added": "2026-11-24"
   }
 ]
