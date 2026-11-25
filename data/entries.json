@@ -2428,5 +2428,132 @@
     "repo": "datawhalechina/agentic-robotics",
     "summary": "Open tutorial on how LLM agents command robots through tools. The 13 theory chapters cover capability interfaces, orchestration, monitoring and recovery, memory, skills, evaluation, and agent-driven policy training, data collection and simulation. Simulation and real-robot parts are still under construction (Alpha).",
     "added": "2026-11-24"
+  },
+  {
+    "id": "embodiedstudio",
+    "title": "EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation",
+    "authors": "Yang Zhao, Xubo Yang",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32534"
+    },
+    "summary": "Task-driven simulation generation platform in which a coding agent jointly authors scene, task, robot-behavior and rubric programs under closed-loop simulation feedback and independent review. Reports improved task readiness, rubric faithfulness and physical stability across scene generation, rubric evaluation, ablation and learning studies. Execution experience is used for policy adaptation.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "reset-one-demonstration-verified-world",
+    "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+    "authors": "Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31894"
+    },
+    "summary": "Reconstructs a world and a frozen success criterion from one real demonstration, then has an LLM coding agent evolve task graphs and skill code, deployed with zero runtime LLM calls. On 8 tasks, 97% average success on unseen layouts in simulation versus 27% zero-shot code, 31% per-task pi0.5 and 50% Diffusion Policy; 80% of 280 real trials on 4 robots.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "evomisty",
+    "title": "EvoMisty: Building, Optimizing, and Evolving Capabilities on a Social Robot",
+    "authors": "Xiao Wang, Lu Dong, Ifeoma Nwogu, Srirangaraj Setlur, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31341",
+      "project": "https://wangxiaoshawn.github.io/projects/evomisty/index.html"
+    },
+    "summary": "Plugin-based framework where coding agents build a control program from documentation, verify capabilities on a physical Misty II robot, optimize task programs against user metrics and distill reusable skills. Claude Code and Codex construct 109 and 107 verified capabilities and complete all 28 AutoMisty tasks plus seven additional tasks.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "atomic-policy",
+    "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
+    "authors": "Kaidi Zhang, Pengyuan Guo, Zhengtong Xu, Caiyi Zhang, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32813",
+      "project": "https://aaronzkd.github.io/atomic-policy/"
+    },
+    "summary": "A VLM estimates symbolic state and goal and a PDDL solver builds a skill plan. An agentic harness steers each learned skill through language, visual pointing or both, verifies outcomes and replans. Evaluated in simulation, including generalist policies on MolmoSpaces, and on a real robot for long-horizon manipulation.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "roboharness-rl",
+    "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+    "authors": "Liyang Li, Mingyu Liu, Xiaoman Li, Zhiyue Zhao, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32016",
+      "project": "https://aim-uofa.github.io/RoboHarness-RL/"
+    },
+    "summary": "Agentic RL framework improving VLM manipulation through tool calls, using supervised fine-tuning then multi-turn RL with task-outcome rewards and a LiteHarness with hierarchical memory. With Qwen3.5-9B, success rises from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "iclworld",
+    "title": "ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds",
+    "authors": "Qingle Liu, Jieming Li, Pei-lin Li, Shenghan Zheng, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32649",
+      "project": "https://iclworld.github.io",
+      "code": "https://github.com/ICLWorld/ICLWorld"
+    },
+    "repo": "ICLWorld/ICLWorld",
+    "summary": "Online benchmark with 30 environments, 630 demonstration videos and 160 tasks with counter-intuitive rules, plus the UIverse harness, covering computer use and robot use. Across six frontier models, the strongest agents succeed on 82% and 76% of computer-use runs but 27% and 26% of robot-use runs.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "next-manip",
+    "title": "Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation",
+    "authors": "Jiayi Liu, Ke Ye, Jiaming Zhou, Yufei Huang, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32533"
+    },
+    "summary": "Framework combining a multimodal agent with a learned policy, using an Agent Invocation Controller (a lightweight classifier) to allocate control and Task Dynamics Context built from in-context examples. Evaluated on two simulation benchmarks and real-world experiments, reporting state-of-the-art performance with reduced agent inference cost.",
+    "added": "2026-11-25"
+  },
+  {
+    "id": "regrasp-or-skip",
+    "title": "Regrasp or Skip? Tactile Probing for Agentic Robot Manipulation",
+    "authors": "jhyeong687",
+    "date": "2026-11-23",
+    "venue": "GitHub",
+    "category": "force",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jhyeong687/regrasp-or-skip"
+    },
+    "repo": "jhyeong687/regrasp-or-skip",
+    "summary": "SO-ARM101 and PaXini tactile testbed with MuJoCo pilots in which an LLM agent generates placement waypoints from force and moment data. Across 36 matched trials on three new shell geometries, the agent succeeded on 33/36 versus 34/36 for the previous rule. Mean time including inference was 39.66 s versus 7.97 s.",
+    "added": "2026-11-25"
   }
 ]
