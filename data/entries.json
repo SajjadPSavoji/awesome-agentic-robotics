@@ -2555,5 +2555,104 @@
     "repo": "jhyeong687/regrasp-or-skip",
     "summary": "SO-ARM101 and PaXini tactile testbed with MuJoCo pilots in which an LLM agent generates placement waypoints from force and moment data. Across 36 matched trials on three new shell geometries, the agent succeeded on 33/36 versus 34/36 for the previous rule. Mean time including inference was 39.66 s versus 7.97 s.",
     "added": "2026-11-25"
+  },
+  {
+    "id": "toward-agentic-robotics-harness-design",
+    "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+    "authors": "Yuxiang Lai, Jike Zhong, Yu-Jhe Li, Lan Wang, et al.",
+    "date": "2026-11-25",
+    "venue": "Preprint",
+    "category": "vs",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.34778"
+    },
+    "summary": "Evaluates over 470,000 rollouts across eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints in seven controlled studies of policy-harness design for VLM robot-use agents. The reference recipe X-Harness lifts base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "seek-self-evolution-execution-knowledge",
+    "title": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+    "authors": "Zeyang Guan, Qihao Zhao, Rui Gong, Zhang Haitian, et al.",
+    "org": "Nanyang Technological University; Microsoft Research; National University of Singapore",
+    "date": "2026-11-25",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.33915",
+      "project": "https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/",
+      "code": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation"
+    },
+    "repo": "ZeyangGuan/SEEK-Agentic-Robot-Manipulation",
+    "summary": "Agentic framework with a Self-Evolving Programmatic Policy and a Persistent Action-Effect Bank that keeps the model fixed. On RoboDojo, ten attempts raise average task score from 27.0 to 54.4 and success from 19.7% to 48.0% across 42 tasks. On 34 tasks with GPT-6.2 Astra it reaches 80.1 versus 49.6 for direct acting, with 77.6% fewer model requests.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "roboevo2-harness-policy-co-evolution",
+    "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+    "authors": "Chenzhi Liu, Jiehong Lin, Wei Huang, Xuzhao Huang, et al.",
+    "date": "2026-11-25",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.34675",
+      "project": "https://kaiknower.github.io/RoboEvo2/",
+      "code": "https://github.com/kaiknower/RoboEvo2"
+    },
+    "repo": "kaiknower/RoboEvo2",
+    "summary": "Recursive co-evolution where a coding agent searches Code, Code+ICL and Code+Policy routes and consolidates verified skills, routing and memory, then verified trajectories train the policy via Counterfactual Preference Distillation. On LIBERO-PRO, standalone success rises from 11.0% to 84.1% and hybrid from 30.4% to 90.5%. Hybrid success is 95.0% on Unitree G1-D.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "demofoundry-coding-agents-generative-rendering",
+    "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+    "authors": "Ruixiang Wang, Xinyue Yao, Xuanning Zhou, Yueci Deng, et al.",
+    "date": "2026-11-25",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.34671",
+      "project": "https://robbinw.github.io/DemoFoundry-Web"
+    },
+    "summary": "Coding agents build real-proxy video pairs to train a video renderer and write executable interaction programs that run in a physics simulator to produce proxy videos with aligned actions. The renderer converts these into photorealistic observations. Policies trained on the generated demonstrations outperform raw-simulation training and approach training on an equal number of real demonstrations.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "regharness-code-as-policy-agents",
+    "title": "RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills",
+    "authors": "Shengming Liu, Yunyi Gao, Xinyi Wang, Jianyong Sun, et al.",
+    "date": "2026-11-25",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.33739"
+    },
+    "summary": "Two-level harness for the RATs agent team: run-time governance with a verifier and LLM auditor, plus between-run refinement of skills, primitives and rules by a coding agent. With one low-cost model it reaches 87.8% (158/180) on paired LIBERO-PRO trials versus 39.4% for RATs, and 72.0% on MolmoSpaces, without a VLA policy or demonstrations.",
+    "added": "2026-11-26"
+  },
+  {
+    "id": "roboarc-physical-puzzles",
+    "title": "RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints",
+    "authors": "Qineng Wang, Jianwen Lyu, Pingyue Zhang, Reuben Tan, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.33390",
+      "project": "https://roboarc.embodied-first-exam.ai"
+    },
+    "summary": "Benchmark of 90 tasks in six constraint types on three robots in MuJoCo, with Privileged and Standard regimes. Seven coding agents and four VLA policies are evaluated. The best agent, GPT-6 Astra in Codex, solves 86% of tasks in the Privileged regime and 43% in the Standard regime. The four zero-shot VLA policies solve none of their 18 one-arm puzzles.",
+    "added": "2026-11-26"
   }
 ]
