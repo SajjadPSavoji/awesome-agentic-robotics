@@ -2654,5 +2654,21 @@
     },
     "summary": "Benchmark of 90 tasks in six constraint types on three robots in MuJoCo, with Privileged and Standard regimes. Seven coding agents and four VLA policies are evaluated. The best agent, GPT-6 Astra in Codex, solves 86% of tasks in the Privileged regime and 43% in the Standard regime. The four zero-shot VLA policies solve none of their 18 one-arm puzzles.",
     "added": "2026-11-26"
+  },
+  {
+    "id": "e-repl",
+    "title": "jasgcode/e_repl",
+    "authors": "jasgcode",
+    "date": "2026-11-17",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jasgcode/e_repl"
+    },
+    "repo": "jasgcode/e_repl",
+    "summary": "Framework for studying language-model agents that control robots. The agent's only action is running Python cells against tools in a persistent namespace. It records each run with its recipe. It separates refuse() from give_up(), grades claimed success with a world grader, supports multi-agent runs, and audits loop judges on held-out rounds.",
+    "added": "2026-11-26"
   }
 ]
