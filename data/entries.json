@@ -2670,5 +2670,21 @@
     "repo": "jasgcode/e_repl",
     "summary": "Framework for studying language-model agents that control robots. The agent's only action is running Python cells against tools in a persistent namespace. It records each run with its recipe. It separates refuse() from give_up(), grades claimed success with a world grader, supports multi-agent runs, and audits loop judges on held-out rounds.",
     "added": "2026-11-26"
+  },
+  {
+    "id": "jackbjed-agentic-robotics",
+    "title": "jackbjed/agentic-robotics",
+    "authors": "jackbjed",
+    "date": "2026-11-24",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jackbjed/agentic-robotics"
+    },
+    "repo": "jackbjed/agentic-robotics",
+    "summary": "Research system in which a headless Claude Code session revises robot skill programs through budgeted simulated practice. The setting is a MuJoCo twin of a Franka Panda table. Milestone 1 reproduces the original clutter-pick skill with identical verdicts on 300/300 test episodes, at 0.950 success. Planned comparisons cover simulator fidelity and direct VLM control versus VLM planning with skills.",
+    "added": "2026-11-27"
   }
 ]
