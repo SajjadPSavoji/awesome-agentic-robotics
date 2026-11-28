@@ -2686,5 +2686,39 @@
     "repo": "jackbjed/agentic-robotics",
     "summary": "Research system in which a headless Claude Code session revises robot skill programs through budgeted simulated practice. The setting is a MuJoCo twin of a Franka Panda table. Milestone 1 reproduces the original clutter-pick skill with identical verdicts on 300/300 test episodes, at 0.950 success. Planned comparisons cover simulator fidelity and direct VLM control versus VLM planning with skills.",
     "added": "2026-11-27"
+  },
+  {
+    "id": "touchmem",
+    "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+    "authors": "FVL-Repo",
+    "date": "2026-11-26",
+    "venue": "GitHub",
+    "category": "force",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/FVL-Repo/TouchMem"
+    },
+    "repo": "FVL-Repo/TouchMem",
+    "summary": "Code-as-Policies framework for VLM-based robotic coding agents to acquire, remember and reuse tactile manipulation skills. It converts optical tactile inputs into a 7D per-fingertip feature vector. It compresses interactions into contact-event records and a tactile skill library (66 skills). It runs 18 tactile tasks in OpenViTac simulation. The README gives no results.",
+    "added": "2026-11-28"
+  },
+  {
+    "id": "skeptic-grounding-failure-diagnosis",
+    "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
+    "authors": "Wenfang Sun, Jianghao Deng, Wenzhe Yin, Yingjun Du, et al.",
+    "date": "2026-11-26",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.33560",
+      "project": "https://wenfangsun.cn/Skeptic/",
+      "code": "https://github.com/lmsdss/Skeptic"
+    },
+    "repo": "lmsdss/Skeptic",
+    "summary": "Training-free protocol for robot skill discovery. It diagnoses failures from measured action outcomes. It admits a skill only if its program meets a development-success threshold and an independent verifier reproduces the repair. On 80 LIBERO-Pro tasks, held-out success rose from 63.4% to 78.3% with the same frozen model and revision budget.",
+    "added": "2026-11-28"
   }
 ]
