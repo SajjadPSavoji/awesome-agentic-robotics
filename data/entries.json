@@ -2720,5 +2720,21 @@
     "repo": "lmsdss/Skeptic",
     "summary": "Training-free protocol for robot skill discovery. It diagnoses failures from measured action outcomes. It admits a skill only if its program meets a development-success threshold and an independent verifier reproduces the repair. On 80 LIBERO-Pro tasks, held-out success rose from 63.4% to 78.3% with the same frozen model and revision budget.",
     "added": "2026-11-28"
+  },
+  {
+    "id": "so101-amp",
+    "title": "so101-amp: an agentic manipulation policy for the SO-101",
+    "authors": "AtharvaBhorpe",
+    "date": "2026-11-28",
+    "venue": "GitHub",
+    "category": "icl",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AtharvaBhorpe/so101-amp"
+    },
+    "repo": "AtharvaBhorpe/so101-amp",
+    "summary": "A coding agent drives a LeRobot SO-101 arm by writing Python against a robot SDK. It uses RGB-D perception, SAM3 masks, previews of each plan on the camera image and a Rerun viewer. It follows Apple's AMP1 design. Scripted pick and place on the real arm: 8/8 trials, median place error 3.5 mm. Agent-driven demos are also reported.",
+    "added": "2026-11-28"
   }
 ]
