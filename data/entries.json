@@ -2736,5 +2736,85 @@
     "repo": "AtharvaBhorpe/so101-amp",
     "summary": "A coding agent drives a LeRobot SO-101 arm by writing Python against a robot SDK. It uses RGB-D perception, SAM3 masks, previews of each plan on the camera image and a Rerun viewer. It follows Apple's AMP1 design. Scripted pick and place on the real arm: 8/8 trials, median place error 3.5 mm. Agent-driven demos are also reported.",
     "added": "2026-11-28"
+  },
+  {
+    "id": "robomite",
+    "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+    "authors": "Shilin Ma, Mu Lin, Chubin Zhang, Deyi Zhu, et al.",
+    "org": "Tsinghua University; Tencent Robotics X",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37041"
+    },
+    "summary": "Benchmark of 17 multi-turn task suites with four types of cross-task dependency, plus 1,700 demonstrations from an LLM-driven pipeline. It evaluates agent harnesses, foundation models and manipulation tools. Structured prior-interaction representations add 4.9 points of full-sequence success over a keyframe-only baseline. Privileged object pose adds 21.1 points to Code-as-Policy, and VLA slightly outperforms it.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "robohome",
+    "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+    "authors": "Haifeng Zhang, Yuchen Wang, Yuchen Bian, Ningze Qi, et al.",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37700"
+    },
+    "summary": "Framework that generates whole-home simulation scenes from real floorplans. A coding agent writes each task as a program to produce long-horizon trajectories without human demonstrations. It saves a scene in 91.7% of 60 attempts. On the Unitree G1 the generation pass rate is 87.3%, at about $70 of API fees per hour of data.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "rally-robotic-harnesses",
+    "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+    "authors": "Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki, et al.",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37676",
+      "project": "https://rally-robot.github.io/"
+    },
+    "summary": "RALLY: a second agent (Alice) reads a harness's code policy and proposes environment variations or related tasks for refinement. Refined on LIBERO, adversarial Alice raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%) and GaP (+13.7%). Collaborative Alice gives 62.8% on the suite's other tasks versus 11.7% without. Simulation-refined policies succeed in 92.5% of real-robot trials.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "leaf-learning-from-failure",
+    "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
+    "authors": "Yuxiang Xie, Chenyu Zhang, Ho-Jui Fang, Enqiao Lu, et al.",
+    "date": "2026-11-26",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36670"
+    },
+    "summary": "Benchmark of 40 manipulation tasks with hidden traps, with agent and robot harnesses over one MCP interface. It separates clean success, in-attempt repair and cross-attempt recovery. Diagnosing the hidden cause is the main bottleneck for frontier agents. VLA and WAM policies show limited recovery. Releases over 6 million labeled replay frames with reasoning traces.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "leap-lean-as-policy",
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "authors": "Weichen Fan, Kairui Hu, Haiwen Diao, Siyuan Hu, et al.",
+    "date": "2026-11-26",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36564",
+      "project": "https://lean-as-policy.github.io/",
+      "code": "https://github.com/WeichenFan/LEAP"
+    },
+    "repo": "WeichenFan/LEAP",
+    "summary": "A language-model agent writes a task's feasible action set as a Lean 4 action family over a shared library of physical laws. An objective selects one action, which is checked with interval arithmetic and optionally the Lean kernel before execution. LEAP-Harness is validated on RoboDojo, RoboCasa365 and LIBERO-Pro.",
+    "added": "2026-11-30"
   }
 ]
