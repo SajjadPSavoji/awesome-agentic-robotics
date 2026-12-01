@@ -2832,5 +2832,179 @@
     },
     "summary": "CaTS is an agentic framework that analyzes a single human RGB-D demonstration. It uses tactile patterns as priors to synthesize stage-specific supervisors, then compiles them into a program that runs locally without further foundation-model calls. Across six real-robot and twenty simulated tasks, it outperforms all evaluated baselines in average success rate.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "hardwarersi",
+    "title": "Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware",
+    "authors": "Yida Yang, Ao Zhou, Wei He, Guang Chen",
+    "org": "Tongji University",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39816"
+    },
+    "summary": "HardwareRSI lets a closed-loop manipulation agent redesign its own mechanisms and sensors from execution feedback. On HardwareRSI-Bench, with 30 attempts per task, it completes 33 of 36 simulated tasks, 3 with original hardware and 30 after redesign. On a physical robot it designs gripper sleeves to lift a box.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "agentic-robotics-functional-perspective",
+    "title": "Agentic Robotics: A Functional Perspective",
+    "authors": "Shaoli Hu, Kaichen Zhou, Xuan Qi, Yuhong Zhao, et al.",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "foundations",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39572"
+    },
+    "summary": "Survey of agentic robotics across four functional aspects: perception and state representation, action interfaces, decision-making and planning, and closed-loop feedback with capability improvement. It reviews benchmarks and reported results on how evaluations measure agentic execution and capability improvement, and outlines research directions.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "harness-squared",
+    "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+    "authors": "Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41846"
+    },
+    "summary": "A coding agent builds the harness a VLM deploys, training a visuomotor skill and a visual localizer for stages the VLM cannot control or perceive. On eight fine-grained RoboDojo tasks, average success rises to 69.0% from 38.5%. On a real dual-arm robot it outperforms a VLA trained on 100 demonstrations per task on both insertion tasks.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "roma-vlm-robot-policy",
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+    "authors": "Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41797",
+      "project": "https://vlm-as-policy.github.io/RoMA"
+    },
+    "summary": "A VLM coding agent synthesizes 5,000 executable simulation environments with verified success checks. RoMA-27B is post-trained in them and plans primitive actions. Scaling from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%. It reaches 39.3% on RoboLab-120 and 76.7% over 30 real-world trials.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "rift",
+    "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+    "authors": "Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41314",
+      "code": "https://github.com/JunhaoWu7/RIFT",
+      "project": "https://rift-team.github.io"
+    },
+    "repo": "JunhaoWu7/RIFT",
+    "summary": "RIFT has 100 single-image tasks from 88 laser-scanned rooms. It evaluates six coding agents and four single-image 3D methods in MuJoCo, Isaac Sim and SAPIEN. The strongest coding agent scores 50.72 to 56.62 out of 100, about five times the best single-pass baseline. Policies fine-tuned in reconstructed scenes raise real contact manipulation success from 0.0% to 16.7%.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "labapprentice",
+    "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics",
+    "authors": "Guoyue Xu, Mengzhao Jia, Yu Zhou, Qiang Jiang, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40568"
+    },
+    "summary": "A coding agent improves a wetlab robotics harness without robot demonstrations or weight changes, accumulating tools, skills and bench measurements in a skill store. On a Kinova Gen3 arm over five tasks, agent-and-robot time fell 22-59% from first to last run. Empty-store controls took 1.6-3.5x as long on pouring and splitting.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "pixel-code-policy",
+    "title": "Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations",
+    "authors": "Hanxiao Jiang, Chenhao Hong, Qinxi Yu, Yuwen Gong, et al.",
+    "org": "Columbia University, University of Illinois Urbana-Champaign",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "vs",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40331",
+      "project": "https://jianghanxiao.github.io/pixel-code-policy/"
+    },
+    "summary": "Coding agents generate pure-code visuomotor policies from dozens of expert demonstrations, with no neural networks at inference and under 19 ms per call on a CPU. On 15 real-world tasks and all 50 RoboTwin 2.0 tasks, they achieve higher average success than the compared neural policies.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "wb-rsi",
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "authors": "Yutian Zhang, Siyuan Ma, Runhan Huang, Hanyu Zhu, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41697"
+    },
+    "summary": "An agentic orchestrator with an evolving harness of experience memory, reusable skills, world-model planning and active perception, updated between deployment rounds without weight updates. On a physical Unitree G1 humanoid it reaches 90% mean success across five whole-body loco-manipulation tasks, outperforming VLA, WAM and agentic baselines.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "atlas-agentic-harness",
+    "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+    "authors": "Junli Ren, Kaixiang Yao, Junfeng Long, Tao Huang, et al.",
+    "date": "2026-11-29",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39194",
+      "project": "https://atlas-humanoid.github.io"
+    },
+    "summary": "An agentic harness edits human motion for humanoid loco-manipulation from one human video and one prompt, with no VLA or WAM training. Online correction raises real floor-pick success from 25% to 63%. On three SIMPLE whole-body pick tasks it succeeds in 29, 28 and 30 of 30 episodes, competitive with policies fine-tuned on 100 demonstrations per task.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "robo-pi",
+    "title": "HenryLiu0405/robo-pi",
+    "authors": "HenryLiu0405",
+    "date": "2026-12-01",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/HenryLiu0405/robo-pi",
+      "post": "https://sleek-shrine-z3v7.here.now/"
+    },
+    "repo": "HenryLiu0405/robo-pi",
+    "summary": "Runs a Pi agent on Embodied First Exam simulator tasks with a persistent Python tool, 35 bundled Skills and registrable Tools such as VLA, WAM, VLN or RL policies. On 79 matched tasks, Gemini used 43-68% as many input tokens per attempt as three coding harnesses. Robo-Pi had 67 successes in 237 attempts and Codex 66 in 237.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "robo-swe",
+    "title": "Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories",
+    "date": "2026-11",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.16116"
+    },
+    "summary": "Dataset of 236 executable issue-resolution tasks mined from merged pull requests in 28 public robotics repositories across four domains, including ROS 2 systems and simulation and physics engines. It evaluates coding agents on domain-specific robot software.",
+    "added": "2026-12-01"
   }
 ]
