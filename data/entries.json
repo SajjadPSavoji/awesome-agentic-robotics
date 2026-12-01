@@ -2816,5 +2816,21 @@
     "repo": "WeichenFan/LEAP",
     "summary": "A language-model agent writes a task's feasible action set as a Lean 4 action family over a shared library of physical laws. An objective selects one action, which is checked with interval arithmetic and optionally the Lean kernel before execution. LEAP-Harness is validated on RoboDojo, RoboCasa365 and LIBERO-Pro.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "code-as-tactile-supervisor",
+    "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+    "authors": "Zhuoran Li, Yizhe Wu, Rui Li, Hao Ma, et al.",
+    "date": "2026-11-28",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38632",
+      "project": "https://iairplane.github.io/tactile_agent_page/"
+    },
+    "summary": "CaTS is an agentic framework that analyzes a single human RGB-D demonstration. It uses tactile patterns as priors to synthesize stage-specific supervisors, then compiles them into a program that runs locally without further foundation-model calls. Across six real-robot and twenty simulated tasks, it outperforms all evaluated baselines in average success rate.",
+    "added": "2026-11-30"
   }
 ]
