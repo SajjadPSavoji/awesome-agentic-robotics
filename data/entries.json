@@ -2375,10 +2375,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2611.31098"
+      "paper": "https://arxiv.org/abs/2611.31098",
+      "code": "https://github.com/real2worlds2real/real2worlds2real"
     },
     "summary": "A tool-orchestration harness in which an agent builds digital twins and digital cousins from limited visual observations, then coordinates data generation, policy learning and refinement from rollout feedback. Validated procedures are distilled into reusable skills. Reports real-world policy transfer and improved world-building efficiency with skill reuse.",
-    "added": "2026-11-24"
+    "added": "2026-11-24",
+    "repo": "real2worlds2real/real2worlds2real"
   },
   {
     "id": "contact-harness",
@@ -2502,10 +2504,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2611.32016",
-      "project": "https://aim-uofa.github.io/RoboHarness-RL/"
+      "project": "https://aim-uofa.github.io/RoboHarness-RL/",
+      "code": "https://github.com/aim-uofa/RoboHarness-RL"
     },
     "summary": "Agentic RL framework improving VLM manipulation through tool calls, using supervised fine-tuning then multi-turn RL with task-outcome rewards and a LiteHarness with hierarchical memory. With Qwen3.5-9B, success rises from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro.",
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "repo": "aim-uofa/RoboHarness-RL"
   },
   {
     "id": "iclworld",
@@ -2619,10 +2623,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2611.34671",
-      "project": "https://robbinw.github.io/DemoFoundry-Web"
+      "project": "https://robbinw.github.io/DemoFoundry-Web",
+      "code": "https://github.com/RobbinW/DemoFoundry"
     },
     "summary": "Coding agents build real-proxy video pairs to train a video renderer and write executable interaction programs that run in a physics simulator to produce proxy videos with aligned actions. The renderer converts these into photorealistic observations. Policies trained on the generated demonstrations outperform raw-simulation training and approach training on an equal number of real demonstrations.",
-    "added": "2026-11-26"
+    "added": "2026-11-26",
+    "repo": "RobbinW/DemoFoundry"
   },
   {
     "id": "regharness-code-as-policy-agents",
