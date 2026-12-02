@@ -3012,5 +3012,117 @@
     },
     "summary": "Dataset of 236 executable issue-resolution tasks mined from merged pull requests in 28 public robotics repositories across four domains, including ROS 2 systems and simulation and physics engines. It evaluates coding agents on domain-specific robot software.",
     "added": "2026-12-01"
+  },
+  {
+    "id": "agentic-ai-long-horizon-design-comparison",
+    "title": "Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches",
+    "authors": "Michal Johnson, Charith Munasinghe, Lei Fu, Jorge Peña Queralta et al.",
+    "org": "Zurich University of Applied Sciences",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "foundations",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01746"
+    },
+    "summary": "Classifies 21 agentic robot frameworks along five design dimensions. Eight compare against a VLA on the same tasks, and most report higher success. Eleven use a foundation model to judge step success, but only one reports that judge's accuracy. No two share a benchmark. Proposes a protocol that changes one design dimension at a time.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "gigaevo-robotics",
+    "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+    "authors": "Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02290",
+      "project": "https://gigaevo-robotics.github.io"
+    },
+    "summary": "An agentic evolutionary framework that combines coding agents, rollout-driven program refinement and quality-diversity search to evolve robot controllers, then distills them into a persistent skill library. Reports a mean Q-score of 0.689 on 14 BEHAVIOR-1K tasks, 98.36% success on 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "touchmem-2",
+    "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+    "authors": "Jizhong Li, Mufan Shi, Nan Min, DaLi Zhou et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01109"
+    },
+    "summary": "Built on CaP-X. VLM coding agents encode tactile readings into compact physical features, compress interaction histories into contact records and skills, and retrieve them with checks against live sensor feedback. Evaluated on an eight-task benchmark (TouchMem-Bench) and two real-robot tasks. Reports 86.3% and 77.5% average success in the representation and memory evaluations.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "robosimready",
+    "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+    "authors": "Bingxuan Li, Siqi Song, Rui Yang, Jiarui Yao et al.",
+    "org": "University of Illinois Urbana-Champaign",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00957",
+      "project": "https://robosimready.github.io"
+    },
+    "summary": "A benchmark with three tracks (Scene, Object and Demonstration Real2Sim) in two simulators. Coding agents build simulator assets from real observations, and executable tests check loading, contact stability, articulation, grasping and replay. Across six coding agents, the highest composite score is 43 out of 100.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "orcas",
+    "title": "ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis",
+    "authors": "Makoto Sato, Nobuaki Fukuchi, Kei Kase",
+    "org": "The University of Tokyo; NVIDIA Japan",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00846"
+    },
+    "summary": "Coding agents build and repair TAMP experts from language instructions and simulator state, without source demonstrations. Reports 92.7% mean program success on LIBERO-PRO and higher success than CaP-Agent0 and RATs on four tasks. Generates 1,000 demos per task in 110 min on average. Policies trained on this data reach 85% across two real tasks.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "kard-robodojo",
+    "title": "KnowinAgent-for-RoboDojo Technical Report",
+    "authors": "Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01893"
+    },
+    "summary": "A harness in which a coding agent controls two arms through short Python programs, using a fixed VLM with no demonstrations or weight updates. Skills are edited during practice and then frozen. On 270 RoboDojo episodes with GPT-6 Astra it scores 87.60/100 (82.8% success). It reaches 95.0% average success on 10 RoboTwin 2.0 tasks.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "insync",
+    "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+    "authors": "Junwei Yu, Tsung-Han Wu, Zirui Wang, Fangzhou Zhao et al.",
+    "org": "UC Berkeley",
+    "date": "2026-11-29",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/InSync-robotics/InSync"
+    },
+    "repo": "InSync-robotics/InSync",
+    "summary": "Trains a VLM System 2 planner with reinforcement learning. During training only, a rule-based world-state verifier checks each command against the world state before and after execution and penalizes inconsistencies. Evaluated on EB-ALFRED, zero-shot on EB-Habitat, RoboLab-120 and LIBERO-PRO, with task success and planning-inconsistency metrics.",
+    "added": "2026-12-02"
   }
 ]
