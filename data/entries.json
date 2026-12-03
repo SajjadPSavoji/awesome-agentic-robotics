@@ -3124,5 +3124,54 @@
     "repo": "InSync-robotics/InSync",
     "summary": "Trains a VLM System 2 planner with reinforcement learning. During training only, a rule-based world-state verifier checks each command against the world state before and after execution and penalizes inconsistencies. Evaluated on EB-ALFRED, zero-shot on EB-Habitat, RoboLab-120 and LIBERO-PRO, with task success and planning-inconsistency metrics.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "resoar",
+    "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+    "authors": "Jan Stiefel, Arthur Alleaume, Jonathan Allen, Qi Wu, et al.",
+    "org": "CSIRO Technology; The University of Adelaide; The University of Queensland",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02952"
+    },
+    "summary": "Framework in which an MLLM planner builds a semi-formal task graph at run time and acts only through a tool interface. Background reflexes driven by a fast decision model and an OS-style interrupt hierarchy halt, preempt or redirect the robot in code. New reflexes come from one sentence without training. Shown with the Razmo sensor head on a Unitree G1 humanoid.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "anchor-executive-harness",
+    "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+    "authors": "Aathman Tharmasanthiran, Robin M. A. Eshraghi, Jayanth Srinivasa, Akshay Jajoo, et al.",
+    "org": "Purdue University; Cisco Systems",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02981"
+    },
+    "summary": "Verify-before-commit harness in which stateless VLM planners act through typed semantic primitives, with programmatic state tracking, visual gates and whole-body IK. Zero-shot, it raises R2R-CE navigation success from 48.0% to 63.0% over a matched-backbone tool-calling agent. On five OmniGibson tasks it raises mean q-score from 26.6% to 67.3% over the 2025 BEHAVIOR Challenge winner.",
+    "added": "2026-12-02"
+  },
+  {
+    "id": "neso",
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "authors": "Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, et al.",
+    "date": "2026-12-01",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02557",
+      "code": "https://github.com/molinx-ai/Neso"
+    },
+    "repo": "molinx-ai/Neso",
+    "summary": "Open-weight 4B and 27B LLM robot-use agents that issue end-effector commands. They are trained by RL in simulation without demonstrations, using a tree curriculum, progress rewards and context annealing. On LIBERO-Spatial, Neso-27B rises from 0.2% to 70.6% success and Neso-4B reaches 71.6%. They succeed in 12 of 40 trials on four unseen real-robot tasks.",
+    "added": "2026-12-02"
   }
 ]
