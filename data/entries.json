@@ -3173,5 +3173,21 @@
     "repo": "molinx-ai/Neso",
     "summary": "Open-weight 4B and 27B LLM robot-use agents that issue end-effector commands. They are trained by RL in simulation without demonstrations, using a tree curriculum, progress rewards and context annealing. On LIBERO-Spatial, Neso-27B rises from 0.2% to 70.6% success and Neso-4B reaches 71.6%. They succeed in 12 of 40 trials on four unseen real-robot tasks.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "usdcraft-v2",
+    "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+    "authors": "Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, et al.",
+    "date": "2026-12-02",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03411",
+      "project": "https://nvlabs.github.io/USDCraft/v2/"
+    },
+    "summary": "A coding agent writes executable part programs that type each object part as a rigid body, rod, shell or volume. A self-improving loop keeps fixes for simulation failures as stability rules and validation checks. Introduces the DailyAct benchmark. Reports more stable and functional objects than prior generators, and sim-trained policies on generated deformables transfer to a real robot.",
+    "added": "2026-12-03"
   }
 ]
