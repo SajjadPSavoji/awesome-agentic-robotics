@@ -3189,5 +3189,86 @@
     },
     "summary": "A coding agent writes executable part programs that type each object part as a rigid body, rod, shell or volume. A self-improving loop keeps fixes for simulation failures as stability rules and validation checks. Introduces the DailyAct benchmark. Reports more stable and functional objects than prior generators, and sim-trained policies on generated deformables transfer to a real robot.",
     "added": "2026-12-03"
+  },
+  {
+    "id": "agentic-data-curation",
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+    "authors": "Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo et al.",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06252"
+    },
+    "summary": "Coding agents write the privileged code that generates demonstrations, then train policies, analyze failures and refine the code. They find data flaws such as long pauses and ambiguous strategies. Across 25 tasks on nine benchmarks, average success on eleven single tasks rises from 34.5% to 98.0%. Policies range from BC-RNN to SmolVLA and π0.5. Some transfer zero-shot to real robots.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "adlib",
+    "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+    "authors": "Wontaek Kim, Daesol Cho, Jeongeun Park, Minjung Kim et al.",
+    "org": "Georgia Institute of Technology",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05833",
+      "project": "https://dnjsxor999.github.io/Agentic-Motion-Adaptation/"
+    },
+    "summary": "A language agent picks motions from a library. A non-generative VLM decision model edits each motion to fit the scene, re-edits it as the scene changes, and asks the agent to rethink only when no edit fits. It uses onboard RGB-D and no task-specific training. It succeeds in 80.7% of episodes on 15 simulated tasks, versus at most 36.7% for two agentic baselines. Also demonstrated on a real humanoid.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "fast-rua",
+    "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+    "authors": "Yanjiang Guo, Haodong Yan, Zhide Zhong, Tun Ban et al.",
+    "org": "RobotEra RUA Team",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06021"
+    },
+    "summary": "A Qwen-based robot-use agent calls 3D perception tools. It is trained with SFT on concise expert traces, then RL in simulation, and makes tool calls in under one second. On LIBERO it reaches 88.76% after 30 RL updates (about 10 hours), above GPT-6 Astra's 80.6%. On held-out RoboLab, zero-shot success rises from 42.1% after SFT to 50.8%.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "snowball-robots-should-not-start-over",
+    "title": "Robots Should Not Start Over",
+    "authors": "Zeyu Lou, Yanhong Zeng, Shaohan Yu, Yong Wang et al.",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05284"
+    },
+    "summary": "SnowBall: a memory agent turns execution records into conditional cases and knowledge. A frozen VLM uses these in context to adapt its actions, and the feedback revises the memory. Reports 56.50% average success on RoboDojo. Fixed libraries raise held-out task-averaged success from 27.3% to 35.5%. Also shows reuse across tasks and embodiments on a real Franka.",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "cadre",
+    "title": "CADRE: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning",
+    "authors": "Hui Yang, Wei Sun, Licheng Zhong, Gim Hee Lee",
+    "org": "Hunan University; National University of Singapore",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/huiyang0613/CADRE",
+      "project": "https://huiyang0613.github.io/CADRE-page/"
+    },
+    "repo": "huiyang0613/CADRE",
+    "summary": "LLM agents (Claude Code or Codex CLI) build RL curricula, diagnose stalled stages and repair rewards while physical milestones stay fixed. Tested on Isaac Lab, over 4,096 held-out states averaged across three runs. Stack Two Cubes reaches 92.0%, Insert-Drawer 98.1% and Insert-Microwave 97.6%. CurricuLLM and HARBOR score 0.0 on all three.",
+    "added": "2026-12-04"
   }
 ]
