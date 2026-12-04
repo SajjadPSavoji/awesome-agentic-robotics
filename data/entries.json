@@ -3270,5 +3270,21 @@
     "repo": "huiyang0613/CADRE",
     "summary": "LLM agents (Claude Code or Codex CLI) build RL curricula, diagnose stalled stages and repair rewards while physical milestones stay fixed. Tested on Isaac Lab, over 4,096 held-out states averaged across three runs. Stack Two Cubes reaches 92.0%, Insert-Drawer 98.1% and Insert-Microwave 97.6%. CurricuLLM and HARBOR score 0.0 on all three.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "embodied-olympics",
+    "title": "Embodied Olympics: benchmarking agentic robots in real-time competition",
+    "authors": "mll-lab-nu",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mll-lab-nu/embodied-olympics"
+    },
+    "repo": "mll-lab-nu/embodied-olympics",
+    "summary": "A benchmark where coding agents build, run and improve robot control programs in simulated sports matches against opponents that also revise their systems. It has 18 sports across six embodiments, from humanoids to a racing drone and a race car. Matches run in real time with vendor torque and speed limits, onboard sensors only and low-level commands. A medal table ranks seven agents.",
+    "added": "2026-12-04"
   }
 ]
