@@ -3286,5 +3286,22 @@
     "repo": "mll-lab-nu/embodied-olympics",
     "summary": "A benchmark where coding agents build, run and improve robot control programs in simulated sports matches against opponents that also revise their systems. It has 18 sports across six embodiments, from humanoids to a racing drone and a race car. Matches run in real time with vendor torque and speed limits, onboard sensors only and low-level commands. A medal table ranks seven agents.",
     "added": "2026-12-04"
+  },
+  {
+    "id": "roboverify",
+    "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics",
+    "authors": "Yize Liu, Jacky Kwok, Yining Hong, Luis Pabon et al.",
+    "org": "Stanford University, NVIDIA",
+    "date": "2026-11-27",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/yzliu84/RoboVerify"
+    },
+    "repo": "yzliu84/RoboVerify",
+    "summary": "When a VLA policy fails at a manipulation task, an LLM agent takes over. It samples K candidate actions per round, and the same model, in a fresh context, picks one using a geometric check table computed in code and pooled perception measurements. Training-free, with no separate verifier model. Evaluated on RoboDojo; releases the TakeOver-520 benchmark.",
+    "added": "2026-12-05"
   }
 ]
