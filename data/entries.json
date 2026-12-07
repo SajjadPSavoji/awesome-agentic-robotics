@@ -3303,5 +3303,21 @@
     "repo": "yzliu84/RoboVerify",
     "summary": "When a VLA policy fails at a manipulation task, an LLM agent takes over. It samples K candidate actions per round, and the same model, in a fresh context, picks one using a geometric check table computed in code and pooled perception measurements. Training-free, with no separate verifier model. Evaluated on RoboDojo; releases the TakeOver-520 benchmark.",
     "added": "2026-12-05"
+  },
+  {
+    "id": "context-aware-failure-recovery-agentic",
+    "title": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+    "authors": "Gyuree Kang, David Hyunchul Shim",
+    "org": "KAIST",
+    "date": "2026-12-03",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06597"
+    },
+    "summary": "Combines VLM task planning, symbolic plan validation, primitive actions and a unified recovery model for planning and execution failures. Reports 87.0% overall accuracy at 0.025 s per sample on a 100-sample recovery evaluation. Validated on a real mobile manipulator across three tasks, including multi-floor delivery.",
+    "added": "2026-12-06"
   }
 ]
