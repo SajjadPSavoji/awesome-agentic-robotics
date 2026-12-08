@@ -2570,10 +2570,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2611.34778"
+      "paper": "https://arxiv.org/abs/2611.34778",
+      "code": "https://github.com/google-research/x-as-policies"
     },
     "summary": "Evaluates over 470,000 rollouts across eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints in seven controlled studies of policy-harness design for VLM robot-use agents. The reference recipe X-Harness lifts base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates.",
-    "added": "2026-11-26"
+    "added": "2026-11-26",
+    "repo": "google-research/x-as-policies"
   },
   {
     "id": "seek-self-evolution-execution-knowledge",
@@ -2785,10 +2787,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2611.37676",
-      "project": "https://rally-robot.github.io/"
+      "project": "https://rally-robot.github.io/",
+      "code": "https://github.com/rally-robot/rally"
     },
     "summary": "RALLY: a second agent (Alice) reads a harness's code policy and proposes environment variations or related tasks for refinement. Refined on LIBERO, adversarial Alice raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%) and GaP (+13.7%). Collaborative Alice gives 62.8% on the suite's other tasks versus 11.7% without. Simulation-refined policies succeed in 92.5% of real-robot trials.",
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "repo": "rally-robot/rally"
   },
   {
     "id": "leaf-learning-from-failure",
@@ -2896,10 +2900,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2611.41797",
-      "project": "https://vlm-as-policy.github.io/RoMA"
+      "project": "https://vlm-as-policy.github.io/RoMA",
+      "code": "https://github.com/vlm-as-policy/RoMA"
     },
     "summary": "A VLM coding agent synthesizes 5,000 executable simulation environments with verified success checks. RoMA-27B is post-trained in them and plans primitive actions. Scaling from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%. It reaches 39.3% on RoboLab-120 and 76.7% over 30 real-world trials.",
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "repo": "vlm-as-policy/RoMA"
   },
   {
     "id": "rift",
@@ -3072,10 +3078,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2612.00957",
-      "project": "https://robosimready.github.io"
+      "project": "https://robosimready.github.io",
+      "code": "https://github.com/RoboSimReady/code"
     },
     "summary": "A benchmark with three tracks (Scene, Object and Demonstration Real2Sim) in two simulators. Coding agents build simulator assets from real observations, and executable tests check loading, contact stability, articulation, grasping and replay. Across six coding agents, the highest composite score is 43 out of 100.",
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "repo": "RoboSimReady/code"
   },
   {
     "id": "orcas",
@@ -3103,10 +3111,12 @@
     "kind": "report",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2612.01893"
+      "paper": "https://arxiv.org/abs/2612.01893",
+      "code": "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo"
     },
     "summary": "A harness in which a coding agent controls two arms through short Python programs, using a fixed VLM with no demonstrations or weight updates. Skills are edited during practice and then frozen. On 270 RoboDojo episodes with GPT-6 Astra it scores 87.60/100 (82.8% success). It reaches 95.0% average success on 10 RoboTwin 2.0 tasks.",
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "repo": "Robo-Harness/KnowinAgent-for-RoboDojo"
   },
   {
     "id": "insync",
@@ -3185,10 +3195,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2612.03411",
-      "project": "https://nvlabs.github.io/USDCraft/v2/"
+      "project": "https://nvlabs.github.io/USDCraft/v2/",
+      "code": "https://github.com/NVlabs/USDCraft"
     },
     "summary": "A coding agent writes executable part programs that type each object part as a rigid body, rod, shell or volume. A self-improving loop keeps fixes for simulation failures as stability rules and validation checks. Introduces the DailyAct benchmark. Reports more stable and functional objects than prior generators, and sim-trained policies on generated deformables transfer to a real robot.",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "repo": "NVlabs/USDCraft"
   },
   {
     "id": "agentic-data-curation",
@@ -3248,10 +3260,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2612.05284"
+      "paper": "https://arxiv.org/abs/2612.05284",
+      "code": "https://github.com/robbyant-research/Agentic-SnowBall"
     },
     "summary": "SnowBall: a memory agent turns execution records into conditional cases and knowledge. A frozen VLM uses these in context to adapt its actions, and the feedback revises the memory. Reports 56.50% average success on RoboDojo. Fixed libraries raise held-out task-averaged success from 27.3% to 35.5%. Also shows reuse across tasks and embodiments on a real Franka.",
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "repo": "robbyant-research/Agentic-SnowBall"
   },
   {
     "id": "cadre",
