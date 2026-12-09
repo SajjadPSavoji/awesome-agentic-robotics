@@ -3333,5 +3333,213 @@
     },
     "summary": "Combines VLM task planning, symbolic plan validation, primitive actions and a unified recovery model for planning and execution failures. Reports 87.0% overall accuracy at 0.025 s per sample on a 100-sample recovery evaluation. Validated on a real mobile manipulator across three tasks, including multi-floor delivery.",
     "added": "2026-12-06"
+  },
+  {
+    "id": "robota-rsi",
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "authors": "Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, et al.",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13193",
+      "project": "https://robota-ai.github.io/robota-rsi/"
+    },
+    "summary": "Coding agents revise harness instructions and executable tools from execution feedback with fixed model weights, through pre-training, consolidation and post-training. On 34 RoboDojo configurations, Robota-Harness raises Opus 5.5 success from 9.1% to 49.4%. Includes real dual-arm transfer.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "kinex",
+    "title": "Kinex: One Self-Improving Agent for Every Robot",
+    "authors": "Chenxiao Gao, Rushi Qiang, Haitong Ma, Yizhou Zhao, et al.",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12448"
+    },
+    "summary": "A three-layer harness (ROS 2 devices, asyncio execution, skills) with Code-as-Policy and Code-as-Skill self-improvement. On RoboDojo, zero-shot success is 77.4%, rising to 79.8% with Code-as-Skill; on RoboCasa, Code-as-Skill raises 41% to 82%. Also tested on a bimanual robot.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "humanoid-world",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+    "authors": "Kuangji Zuo, Jiaqi Bai, Zhuoyuan Yu, Wenqi Liang, et al.",
+    "org": "MARS Lab, Nanyang Technological University",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11498",
+      "project": "https://humanoidworld.github.io/"
+    },
+    "summary": "A sim-to-real humanoid benchmark with 50 reconstructed real scenes, 1K assets built by a coding agent, and 100 tasks. A coding agent also generates physically verified demonstrations. Imitation-learning, VLA and world action models struggle with long-horizon and dexterous tasks.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "cario",
+    "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
+    "authors": "Honglei Jin, Haoyang Yu, Wenshuo Chen, Haozhe Jia, et al.",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10357",
+      "project": "https://www.dstarai.com/cario/"
+    },
+    "summary": "A general-purpose coding agent with robot tools acts as the high-level closed-loop policy, without demonstrations or robot-specific training. Mean task progress is 0.681 on 50 BEHAVIOR episodes versus 0.520 for a baseline coding agent. Also run on a real wheeled dual-arm robot.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "physicalharm",
+    "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+    "authors": "Hangtao Zhang, Nicholas Rober, Sunggun Lee, Zachary Ravichandran, et al.",
+    "date": "2026-12-06",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10080",
+      "project": "https://physicalharm.pages.dev/"
+    },
+    "summary": "A safety benchmark with about 100 harmful tasks on 4 simulated robots, testing LLM agents, VLA policies and world action models. Without attack or defense, LLMs attempt harm in 59.0% of runs and execute it in 51.0%; a brief reminder reduces attempts to 12.6%.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "physguide",
+    "title": "PhysGuide: Steering Robotic Actions through Active Physical Perception",
+    "authors": "Xiyu Zhu, Yunfan Lou, Boxian Yao, Weile Li, et al.",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13239"
+    },
+    "summary": "An LLM agent calls visuo-tactile active perception tools and a property estimator to select actions. Introduces PhysVarBench with eight simulation tasks. Average success is 68.00% there, 47.63 points above the strongest VLA/WAM baseline, and 51.25% on four real-world tasks.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "observation-guided-geometry-vla",
+    "title": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+    "authors": "Huacong Xu, Guang Qi, Haobo Tan, Yunyi Ding, et al.",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12633"
+    },
+    "summary": "Building on HexaShell, a code-writing planner coordinates geometric tools and a local VLA policy, with a visual monitor gating handoffs. Across 50 RoboCasa tasks with 30 episodes each, success is 85.60% with adapted skills and 66.13% without task-specific notes.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "ruacc-3d",
+    "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+    "authors": "Dongzhan Zhou, Xinchi Zhou, Ming Yang, Gang Wu, et al.",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11103"
+    },
+    "summary": "Pairs a simulated 3D-stacked accelerator with a stateless robot tool layer. On DeepSeek-V4.1-Flash, the tool layer raises RoboDojo success from 11.1% to 29.4%. Inference time per successful RoboDojo task falls from about 160 minutes to under 3 minutes (56.4x speedup).",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "r2si",
+    "title": "R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+    "authors": "Honglin Zhang, Xvyuan Liu, Zhaolu Wang, Wentao Jiang, et al.",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.11024"
+    },
+    "summary": "A Recursion Agent reviews episode records and edits the instructions, Python tools and settings of a robot agent, with model weights fixed. On RoboDojo, Score rises from 56.69 to 70.85 and the final system reaches 63.13% success; eight held-out tasks reach 60.00%.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "e2rua",
+    "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+    "authors": "Bohua Zhang, Weimin Ouyang, Yi Zhang, Xiaobao Wei, et al.",
+    "date": "2026-12-07",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10501",
+      "project": "https://bbbbhua1.github.io/e2RUA-page/",
+      "code": "https://github.com/roboquiz/roboquiz"
+    },
+    "repo": "roboquiz/roboquiz",
+    "summary": "A benchmark of 24 bimanual tasks that interleaves visual questions with execution for VLM robot agents. An agentic evaluator revises the harness; five rounds raise three executors' task progress by 13.8-18.9 points and success rates from 0% to 11-19%.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "sparsetobody",
+    "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+    "authors": "Chongyang Xu, Zipeng Ye, Yuchen Xie, Ziliang Feng",
+    "org": "Sichuan University, Meituan",
+    "date": "2026-12-06",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.09664",
+      "project": "https://chongyang-99.github.io/SparseToBody/"
+    },
+    "summary": "A multimodal agent plans keypoint curves and finger synergies in a domain-specific language, executed by frozen sparse whole-body controllers in MuJoCo, with physics checks and iterative repair. Reports 52/52 on single-robot mobile and dexterous manipulation across four humanoids.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "mira-mixed-initiative",
+    "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+    "authors": "Yinpei Dai, Jean Mercat, Isabella Huang, Shanmuga Harikumar, et al.",
+    "date": "2026-12-05",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08595"
+    },
+    "summary": "MIRA coordinates a VLM, a progress-predicting VLA and procedural memory. On RoboCasa365 it reaches 45.5% success versus 16.9% for released π0.5. Using the frozen VLA inside an agentic coding harness reaches 87.9%, delegating 71.4% of control steps to the policy.",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "demoshift-bench",
+    "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+    "authors": "Minyoung Lee, Zhanpeng Luo, Jaehyeon Son, Crimson Stambaugh, et al.",
+    "date": "2026-12-05",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.08887",
+      "project": "https://demoshift.github.io/",
+      "code": "https://github.com/MYMY-young/DemoShift-Bench"
+    },
+    "repo": "MYMY-young/DemoShift-Bench",
+    "summary": "Pairs human demonstration videos with manipulation tasks under five shift axes, testing in-context learning policies and agentic VLM policies. Reports a 12-14%p average success drop under shifts. Agentic VLMs handle visual shifts more reliably but incur high token costs.",
+    "added": "2026-12-08"
   }
 ]
