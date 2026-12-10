@@ -3638,5 +3638,22 @@
     "repo": "kaname-madoka18/MobileRUA",
     "summary": "A robot-use agent framework that combines reachability-mask spatial prompts, offline language task priors, an online TSDF map, and goal-level and motion-level primitives. Without per-task training it reaches a 0.5485 Q-score and 42.00% success on 100 BEHAVIOR-1K tasks, against 0.4572 and 26.00% for RoboHarness V2, and averages 70.5 on 37 RobotAgentBench tasks.",
     "added": "2026-12-09"
+  },
+  {
+    "id": "robolive",
+    "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+    "authors": "Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, et al.",
+    "org": "University of Illinois Urbana-Champaign",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15093",
+      "project": "https://robolive-latent2target.github.io"
+    },
+    "summary": "Latent2Target uses a lightweight probe on a frozen VLM's attention maps to read continuous action targets, running 17 times faster than decoded boxes. RoboLive has the VLM compose motion blocks, run by a multi-rate harness with 20 Hz control. On LIBERO-PRO without pausing the simulator, it succeeds 6 times faster than the strongest robot-use agent baseline. It transfers zero-shot to a real robot.",
+    "added": "2026-12-10"
   }
 ]
