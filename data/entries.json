@@ -3541,5 +3541,102 @@
     "repo": "MYMY-young/DemoShift-Bench",
     "summary": "Pairs human demonstration videos with manipulation tasks under five shift axes, testing in-context learning policies and agentic VLM policies. Reports a 12-14%p average success drop under shifts. Agentic VLMs handle visual shifts more reliably but incur high token costs.",
     "added": "2026-12-08"
+  },
+  {
+    "id": "pace-agentic-continual-embodied-learning",
+    "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+    "authors": "Zirui Li, Zhiqi Mao, Kuiyu Chen, Zhi Hou, et al.",
+    "org": "NTU, ACE Robotics, CUHK",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14682"
+    },
+    "summary": "PACE gives a coding agent three embodied priors as executable tools: manipulation phase structure, counterfactual probes and paired verification. The agent guides continual fine-tuning of a π0.5 policy on four LIBERO-Spatial tasks. A replay rule derived from the diagnosis learns the new task while keeping 53 of 68 old-task episodes that naive fine-tuning forgets.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "dataset-as-policy-dap",
+    "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+    "authors": "Jingliang Li, Daoyuan Zhu, Jindou Jia, Jiahua Dong, et al.",
+    "org": "Sharpa Robotics, Nanyang Technological University",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14378",
+      "project": "https://jingliangli.com/DaP/"
+    },
+    "summary": "A coding agent plans paths over a graph of contact snippets taken from a 300-hour teleoperation dataset of two 22-DoF tactile hands. It fits snippets with stereo vision and fingertip touch and writes the missing motions. On real-robot tasks it succeeds in 80% of trials, compared with 18% for a coding agent without snippets and 0% for a fine-tuned VLA.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "wearable-free-human-real2sim2real",
+    "title": "The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real",
+    "authors": "Sookwan Han, Junsu Kim, Sihun Lim, Hoseung Choi, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14294"
+    },
+    "summary": "Room cameras record people interacting without wearables for sessions of up to 13.8 hours. Each session is rebuilt as a physics twin with posed 3D bodies and objects. A coding agent writes humanoid controllers that pick the box people point at. On a physical humanoid the policy greets a person in every trial and picks the pointed-at box in two of five.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "cap-safe",
+    "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+    "authors": "Zijian Zhang, Zhen Zeng, Zhongshu Gu, Sandeep Pisharody",
+    "org": "University of Wisconsin-Milwaukee, IBM Research",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13899"
+    },
+    "summary": "Eleven Isaac Sim manipulation tasks, each paired with an ISO-12100 safety property, tested with no attack, development-time attacks and deployment-time attacks. Across eight agentic models from three providers, mean safety score falls by 28% under development attacks and 32% under deployment attacks. Defects pass to a VLA through generated training data.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "agentic-progress-estimation-ape",
+    "title": "Agentic Progress Estimation for Robotic Tasks",
+    "authors": "Minha Lee, Jonghoon Lee, Byungwoo Jeon, Seong Hyeon Park, et al.",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.13848"
+    },
+    "summary": "Three VLM agents track gripper motion, object states and physical contact. Their evidence is fused into a structured progress state covering when a failure happened, why, and where to resume. On RoboCasa365 APE improves diagnosis F1 by up to 28.5 points over the strongest baseline. It also gives a 70% relative success-rate gain for a robot foundation model without any training.",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "mobilerua",
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "authors": "Zetian Song, Yijin Wang, Qize Yu, Yue Chen, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.14377",
+      "project": "https://kaname-madoka18.github.io/mobilerua-page/",
+      "code": "https://github.com/kaname-madoka18/MobileRUA"
+    },
+    "repo": "kaname-madoka18/MobileRUA",
+    "summary": "A robot-use agent framework that combines reachability-mask spatial prompts, offline language task priors, an online TSDF map, and goal-level and motion-level primitives. Without per-task training it reaches a 0.5485 Q-score and 42.00% success on 100 BEHAVIOR-1K tasks, against 0.4572 and 26.00% for RoboHarness V2, and averages 70.5 on 37 RobotAgentBench tasks.",
+    "added": "2026-12-09"
   }
 ]
