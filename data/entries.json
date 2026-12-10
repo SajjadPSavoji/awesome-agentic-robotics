@@ -3655,5 +3655,70 @@
     },
     "summary": "Latent2Target uses a lightweight probe on a frozen VLM's attention maps to read continuous action targets, running 17 times faster than decoded boxes. RoboLive has the VLM compose motion blocks, run by a multi-rate harness with 20 Hz control. On LIBERO-PRO without pausing the simulator, it succeeds 6 times faster than the strongest robot-use agent baseline. It transfers zero-shot to a real robot.",
     "added": "2026-12-10"
+  },
+  {
+    "id": "omnisyntax",
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15424",
+      "project": "https://banyuanhao.github.io/OmniSyntax-Page/"
+    },
+    "summary": "Training-free framework where a coding agent writes and revises programs that reconstruct images, video, audio, 3D scans and robot scenes. A solver agent reads these programs to answer questions or control a robot. Introduces the OmniRead benchmark. For GPT-6-Astra, beats the original context by 16.7 points on image-robot-state fusion.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "phycoder",
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15470"
+    },
+    "summary": "Trains a Qwen3.8-27B base model with the SPARK RL framework on binary simulation rewards, with zero demonstrations, to compile live RGB views into executable 6-DoF motion chunks. Reaches 75.0% on LIBERO versus 74.4% for PEAR, using 3.1k H100 GPU-hours. Scores 72.5% zero-shot on LIBERO-Plus.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "robot-daily-exam",
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "authors": "Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15352",
+      "code": "https://github.com/tapeo-ai/robot-daily-exam"
+    },
+    "repo": "tapeo-ai/robot-daily-exam",
+    "summary": "Benchmark in which agents work 10 consecutive workdays in six workplaces with stateful user simulators. Agents build up workspace notes and control code. Frontier MLLMs are evaluated in the same Codex harness. In motor-only mode, GPT-6.2 Astra scores 31.7% and other models 0.3%-6.6%. Cross-day memory adds +13.2%.",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "roboverify-2",
+    "title": "RoboVerify: A Self-Verification Harness for Agentic Robotics",
+    "authors": "Yize Liu, Jacky Kwok, Yining Hong, Luis Pabon, et al.",
+    "org": "Stanford University, NVIDIA",
+    "date": "2026-11-27",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/roboverify/roboverify"
+    },
+    "repo": "roboverify/roboverify",
+    "summary": "Training-free harness in which an LLM agent takes over when a VLA policy fails at manipulation. Each round it samples K candidate actions; the same model, in a fresh context, picks one using geometric checks computed in code and pooled perception measurements. Comes with the TakeOver-520 benchmark.",
+    "added": "2026-12-10"
   }
 ]
