@@ -3720,5 +3720,101 @@
     "repo": "roboverify/roboverify",
     "summary": "Training-free harness in which an LLM agent takes over when a VLA policy fails at manipulation. Each round it samples K candidate actions; the same model, in a fresh context, picks one using geometric checks computed in code and pooled perception measurements. Comes with the TakeOver-520 benchmark.",
     "added": "2026-12-10"
+  },
+  {
+    "id": "physhow",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "authors": "Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han et al.",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17324"
+    },
+    "summary": "From online procedural guides, a coding agent writes the simulation scene, subgoals with safety constraints, and interaction rules. It revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. Over 90% of environments are physically valid, and the method yields PhysHow-Studio, 500 environments. Frontier agentic policies reach at most 28.9%. Practice raises success on unseen tasks from 25.0% to 37.5%.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "opensauce",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang et al.",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17072",
+      "project": "https://robot-opensauce.github.io/"
+    },
+    "summary": "OpenSauce separates platform-agnostic task skills, which coding agents distill, from platform-bound environment MCPs. It is tested across eight simulation platforms and two real embodiments. Skills raise mean test success from 30.0% to 89.4% sim-to-real and from 30.0% to 94.4% real-to-real. Cross-platform success is 100%, against at most 61.3% for VLA and world action models.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "codescaff",
+    "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+    "authors": "Jinhe Tang, Yuhao Wei, Ruixiao Dai, Yanan Zhou et al.",
+    "org": "The University of Sydney",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16912",
+      "project": "https://123qwedsa123.github.io/CodeScaff/"
+    },
+    "summary": "Programs written by a coding agent act as temporary scaffolds for an RL teacher. The teacher imitates a program action only when the critic predicts a higher return, and a visuomotor student is then distilled from it. Across ten simulated tasks under physical randomization, teachers reach 95.9% mean success, against 21.9% for the original programs. The students are deployed zero-shot on a mobile bimanual robot.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "pyrua-coder",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang et al.",
+    "org": "DAGroup, Peking University; NVIDIA; Magenta Labs, Impossible Inc.",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17172",
+      "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+    },
+    "summary": "Residual Contextual Reasoning replaces standalone reasoning with line-level annotations on executable code actions. It is used to train an open 27B robot-use agent in simulation with distillation and RL. The agent uses 18-45x fewer tokens than a reasoning agent of the same size, at about 1 s per turn. It reaches 57.1% on RoboTwin 2.0, 3.8x the strongest VLA or world action model, and runs zero-shot on a dual-arm Franka.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "fleetclaw",
+    "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+    "authors": "Rabea Rogge, Ahmed Abdelgayed, Erik Liu, Markus Fossdal et al.",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16809"
+    },
+    "summary": "A two-layer architecture. A coordination layer merges vehicle states and sensor data into one fleet representation. A retrieval-augmented layer of LLM agents proposes missions and checks them with signal temporal logic verification. It was evaluated in a two-week ocean field campaign in Frohavet, Norway, with six vehicles of three types.",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "arp-sdk",
+    "title": "dorobot-org/arp-sdk",
+    "authors": "dorobot-org",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "data",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/dorobot-org/arp-sdk"
+    },
+    "repo": "dorobot-org/arp-sdk",
+    "summary": "Experimental prototype of the Agentic Robot Protocol (ARP). It provides a Rust/Python execution SDK and fail-closed robot-gateway, MCP adapter and WebSocket adapter services for mobile bases and robot arms. Demos cover Isaac Sim, AgiBot X2/A2, Unitree G1, SO-101 and ReBot B601-RS. Its wire contracts are working drafts that may change.",
+    "added": "2026-12-11"
   }
 ]
