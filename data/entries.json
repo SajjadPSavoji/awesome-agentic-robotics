@@ -3816,5 +3816,22 @@
     "repo": "dorobot-org/arp-sdk",
     "summary": "Experimental prototype of the Agentic Robot Protocol (ARP). It provides a Rust/Python execution SDK and fail-closed robot-gateway, MCP adapter and WebSocket adapter services for mobile bases and robot arms. Demos cover Isaac Sim, AgiBot X2/A2, Unitree G1, SO-101 and ReBot B601-RS. Its wire contracts are working drafts that may change.",
     "added": "2026-12-11"
+  },
+  {
+    "id": "starroboeval-gpt-6-astra-untailored",
+    "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+    "authors": "StarVLA Community",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "vs",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17522",
+      "project": "https://starvla.github.io/blogs/starRoboEval/",
+      "code": "https://github.com/starVLA/starRoboEval"
+    },
+    "summary": "starRoboEval runs each simulation benchmark as a service on a separate host. The agent receives instructions, camera images and robot state. The GPT-6-Astra policy, with one prompt and no tuning, was tested on 14 benchmarks. It scored below the published reference on 11 of 12, including 34.5% vs 99.9% on LIBERO. On VLN-CE it reached 84.2% (314 of 373 routes).",
+    "added": "2026-12-13"
   }
 ]
