@@ -3046,10 +3046,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2612.02290",
-      "project": "https://gigaevo-robotics.github.io"
+      "project": "https://gigaevo-robotics.github.io",
+      "code": "https://github.com/CognitiveAISystems/GigaEvo-Robotics"
     },
     "summary": "An agentic evolutionary framework that combines coding agents, rollout-driven program refinement and quality-diversity search to evolve robot controllers, then distills them into a persistent skill library. Reports a mean Q-score of 0.689 on 14 BEHAVIOR-1K tasks, 98.36% success on 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original.",
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "repo": "CognitiveAISystems/GigaEvo-Robotics"
   },
   {
     "id": "touchmem-2",
@@ -3345,10 +3347,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2612.13193",
-      "project": "https://robota-ai.github.io/robota-rsi/"
+      "project": "https://robota-ai.github.io/robota-rsi/",
+      "code": "https://github.com/robota-ai/robota"
     },
     "summary": "Coding agents revise harness instructions and executable tools from execution feedback with fixed model weights, through pre-training, consolidation and post-training. On 34 RoboDojo configurations, Robota-Harness raises Opus 5.5 success from 9.1% to 49.4%. Includes real dual-arm transfer.",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "repo": "robota-ai/robota"
   },
   {
     "id": "kinex",
@@ -3731,10 +3735,12 @@
     "kind": "paper",
     "evidence": "preprint",
     "links": {
-      "paper": "https://arxiv.org/abs/2612.17324"
+      "paper": "https://arxiv.org/abs/2612.17324",
+      "code": "https://github.com/PhysHow/PhysHow"
     },
     "summary": "From online procedural guides, a coding agent writes the simulation scene, subgoals with safety constraints, and interaction rules. It revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. Over 90% of environments are physically valid, and the method yields PhysHow-Studio, 500 environments. Frontier agentic policies reach at most 28.9%. Practice raises success on unseen tasks from 25.0% to 37.5%.",
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "repo": "PhysHow/PhysHow"
   },
   {
     "id": "opensauce",
