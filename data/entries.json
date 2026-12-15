@@ -3833,5 +3833,81 @@
     },
     "summary": "starRoboEval runs each simulation benchmark as a service on a separate host. The agent receives instructions, camera images and robot state. The GPT-6-Astra policy, with one prompt and no tuning, was tested on 14 benchmarks. It scored below the published reference on 11 of 12, including 34.5% vs 99.9% on LIBERO. On VLN-CE it reached 84.2% (314 of 373 routes).",
     "added": "2026-12-13"
+  },
+  {
+    "id": "thinker-rsi",
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "authors": "Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, et al.",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18668"
+    },
+    "summary": "Agentic robot harness with a three-system architecture: a reasoning agent (S2), a heterogeneous skill library (S1) and a real-time controller (S0). A dual-loop mechanism refines task strategies (Harness RSI) and the underlying models (Policy RSI). Evaluated on RoboDojo, RoboColiseum, DexJoCo and a UBTECH humanoid.",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "lento-1-0",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "authors": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, et al.",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18627"
+    },
+    "summary": "Studies the agent-robot interface between a VLM and robot hardware and identifies a Minimal-Complete interface. Lento 1.0 is an open-weight robot-use agent trained by closed-loop SFT on 6.6k simulated trajectories. It reaches 0.89s network-excluded real-world latency, over 10x faster than GPT-6 Astra, on eight simulation benchmarks and three physical robots.",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "demoevo",
+    "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills",
+    "authors": "Xin Chen, Bohang He, Tianyu Huang, Zipeng Ye, et al.",
+    "date": "2026-12-12",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19550"
+    },
+    "summary": "Initializes a robot program from one teleoperated demonstration in a reconstructed simulator. A coding agent revises it across layouts, first with ground-truth poses and then RGB-D. The vision-only program succeeds on 96% of held-out letter layouts. Distilled skills raise an online agent's success from 25% to 70%.",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "repract",
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "authors": "Zhiling Chen, Jingzhan Ge, Guanxiang Jing, Ruimin Chen, et al.",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18043"
+    },
+    "summary": "RePract is a real-to-sim-to-real framework. Independent coding agents refine recovery programs from simulated failure states, and a practice generator adapts using deployment failures. It reaches 71.7% sim-to-sim success across six assembly tasks versus 52.3% for the strongest baseline. Real robots: 8/10 on Gear Mesh Insertion, 10/10 on Dual-Shaft Cover Assembly.",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "embodied-first-exam-realrobot",
+    "title": "mll-lab-nu/embodied-first-exam-realrobot",
+    "authors": "mll-lab-nu",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mll-lab-nu/embodied-first-exam-realrobot"
+    },
+    "repo": "mll-lab-nu/embodied-first-exam-realrobot",
+    "summary": "Protocol and SOP-backed tasks for evaluating AI coding agents such as Claude Code and Codex on real robots. Within a time limit the agent writes a program and controls the robot through an HTTP API (eai-standard/3.0). Labs supply one robot driver file. The same tasks run in simulation in Embodied First Exam.",
+    "added": "2026-12-14"
   }
 ]
