@@ -4136,5 +4136,21 @@
     "repo": "ai-nuts/self-shot-code",
     "summary": "Self-Shot starts without a demonstration and alternates between execution and review. It builds its own in-context demonstration from gripper interactions, with no expert data, reward or weight updates. With GPT-6.2 Astra (medium) on all 42 RoboDojo tasks, it raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8.",
     "added": "2026-12-15"
+  },
+  {
+    "id": "agccd-agentic-gripper-controller-co-design",
+    "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
+    "authors": "Uksang Yoo, Anton Kourakin, Alvin Zhu, Kaiyuan Chen, et al.",
+    "org": "University of California, Berkeley",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23116"
+    },
+    "summary": "Agentic framework that designs a single-actuator parallel-jaw gripper mechanism and its closed-loop control code from a task description. It uses a harness with 28 parametric mechanisms, CAD components, physics simulation and mechanical verification, and traces failures to causes. In preliminary simulation it completes all six tasks. Stock fingers succeed only on Ethernet cable unplugging, where throughput improves 446%. Finite-element-guided revisions cut peak stress by a median of 91%. A physical robot demo is included.",
+    "added": "2026-12-15"
   }
 ]
