@@ -4185,5 +4185,21 @@
     "repo": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
     "summary": "Toolkit that a coding agent sets up from AGENTS.md. It links modules for real-to-sim (RoboSimStudio), code generation (Graph-as-Policy), self-improvement (ARISE, shown rising from 24.7% to 95.0% over 36 policy versions), data curation, gripper design and benchmarking (VABAR, six task classes).",
     "added": "2026-12-16"
+  },
+  {
+    "id": "autonomous-ai-physical-ai",
+    "title": "autonomous-ai/physical-ai",
+    "authors": "autonomous-ai",
+    "date": "2026-06-04",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/autonomous-ai/physical-ai"
+    },
+    "repo": "autonomous-ai/physical-ai",
+    "summary": "Open-source operating system for agentic robotics. It connects AI agents (Claude Code, Codex, OpenClaw, Hermes) to robots through a CLI, Python and JavaScript SDKs, and a simulator. Programs handle eyes, voice and body, and communicate through topics. Supported robots include Lamp, Reachy Mini and Unitree Go2-W. Apache-2.0 licence.",
+    "added": "2026-12-16"
   }
 ]
