@@ -4152,5 +4152,38 @@
     },
     "summary": "Agentic framework that designs a single-actuator parallel-jaw gripper mechanism and its closed-loop control code from a task description. It uses a harness with 28 parametric mechanisms, CAD components, physics simulation and mechanical verification, and traces failures to causes. In preliminary simulation it completes all six tasks. Stock fingers succeed only on Ethernet cable unplugging, where throughput improves 446%. Finite-element-guided revisions cut peak stress by a median of 91%. A physical robot demo is included.",
     "added": "2026-12-15"
+  },
+  {
+    "id": "rehearsebot",
+    "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+    "authors": "Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang et al.",
+    "org": "Northwestern University",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.24939"
+    },
+    "summary": "Multi-agent framework that reconstructs observed scenes into physical sandboxes where a robot rehearses a program, predicts the outcome and gets feedback before acting. On eight long-horizon tasks it reaches 75% task success versus 40% for the strongest baseline. On ManiGuard it reaches 68.3% safe success versus 11.7% for the best fine-tuned policy.",
+    "added": "2026-12-16"
+  },
+  {
+    "id": "berkeley-agentic-robotics-toolkit",
+    "title": "BART: A Berkeley Agentic Robotics Toolkit",
+    "authors": "BerkeleyAutomation",
+    "org": "BerkeleyAutomation",
+    "date": "2026-12-16",
+    "venue": "GitHub",
+    "category": "methods",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit"
+    },
+    "repo": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+    "summary": "Toolkit that a coding agent sets up from AGENTS.md. It links modules for real-to-sim (RoboSimStudio), code generation (Graph-as-Policy), self-improvement (ARISE, shown rising from 24.7% to 95.0% over 36 policy versions), data curation, gripper design and benchmarking (VABAR, six task classes).",
+    "added": "2026-12-16"
   }
 ]
