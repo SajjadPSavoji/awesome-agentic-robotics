@@ -4201,5 +4201,56 @@
     "repo": "autonomous-ai/physical-ai",
     "summary": "Open-source operating system for agentic robotics. It connects AI agents (Claude Code, Codex, OpenClaw, Hermes) to robots through a CLI, Python and JavaScript SDKs, and a simulator. Programs handle eyes, voice and body, and communicate through topics. Supported robots include Lamp, Reachy Mini and Unitree Go2-W. Apache-2.0 licence.",
     "added": "2026-12-16"
+  },
+  {
+    "id": "explicit-intelligence-code-as-policies",
+    "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments",
+    "authors": "Jianfei Guo, Yufeng Jin, Weiran Liao, Qian Wang, et al.",
+    "org": "Chaser Robotics",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26639"
+    },
+    "summary": "Represents robot tasks as nested statecharts of pre-compiled parametric code-as-policies built from a shared skill library. Coding agents iterate them offline in a real2sim2real digital twin. On a real mobile manipulator, one program does 240 pick-and-places per hour at a shelf. A 19-subtask table-setting task runs in a kitchen twin.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "narcissus-real-to-sim-agent-evolution",
+    "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+    "authors": "Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, et al.",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26114",
+      "project": "https://jin-cao-tma.github.io/narcissus/"
+    },
+    "summary": "Open-source framework that builds digital twins from robot video and known robot geometry, with rigid and deformable contact physics and real-feedback calibration. An unmodified π0.5 policy runs zero-shot in the twins. A harness-equipped coding agent passes physics and visual checks that the base model fails. Failure-driven rule evolution solves tile assembly in simulation without weight updates.",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "xr-harness",
+    "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
+    "authors": "Heiro Lin, Vincent Chen, Haolin Zhuang, Alan Song, et al.",
+    "org": "X Square Robot",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26417",
+      "code": "https://github.com/X-Square-Robot/xr-harness",
+      "project": "https://x2robot.com/pages/xr-harness"
+    },
+    "repo": "X-Square-Robot/xr-harness",
+    "summary": "Framework with a Robot Agent Protocol exposing embodiment primitives to VLMs and visuomotor policies, plus an asynchronous runtime for multi-rate reasoning, verification and human intervention. On RoboDojo it scores 75.5 with GPT-6-Astra (69.3% success) and 45.9 with DeepSeek-V4.1-Flash-1214 (37.7% success). Tested across simulators and multi-arm hardware.",
+    "added": "2026-12-17"
   }
 ]
