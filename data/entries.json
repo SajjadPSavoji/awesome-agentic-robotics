@@ -4252,5 +4252,72 @@
     "repo": "X-Square-Robot/xr-harness",
     "summary": "Framework with a Robot Agent Protocol exposing embodiment primitives to VLMs and visuomotor policies, plus an asynchronous runtime for multi-rate reasoning, verification and human intervention. On RoboDojo it scores 75.5 with GPT-6-Astra (69.3% success) and 45.9 with DeepSeek-V4.1-Flash-1214 (37.7% success). Tested across simulators and multi-arm hardware.",
     "added": "2026-12-17"
+  },
+  {
+    "id": "heron-worldrua-preview",
+    "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+    "authors": "Baorui Ma, Qihao Sun, Jiahui Yang, Zhiqiang Wang, et al.",
+    "org": "ScalaBot",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29099"
+    },
+    "summary": "WorldRUA models robot embodiment, scene geometry and grasped objects as explicit state in code. It validates trajectories with zero-step dry runs and corrects state through wrist-camera aperture sensing and contact reflexes. It reaches 71.74% on RoboDojo without hints and 74.44% with hints, versus 68.87% for the official leader. It scores 89.7% zero-shot on 126 unseen RoboVoLo tasks.",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "grimodex",
+    "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+    "authors": "Wenhui Huang, Tianyu Li, Yuman Gao, Daoyuan Zhu, et al.",
+    "org": "Sharpa Robotics, Nanyang Technological University",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28344",
+      "project": "https://oscarhuangwind.github.io/GrimoDex/"
+    },
+    "summary": "GrimoDex is a code-as-policy robot-use agent framework for dexterous manipulation. It guides exploration with physical knowledge of each hand and refines policies with tactile feedback. Final policies run as standalone programs without language model calls. It reaches 80.3% success across 26 bimanual tasks and 12 arm-hand configurations in Bench2Dex, ahead of the VLAs, world action models and RUAs on the leaderboard.",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "lessons-not-gradients",
+    "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+    "authors": "Yuen Fui Lau, Nga Teng Chan, Yichen Luo, Mohamed Sobhy Morsi, et al.",
+    "org": "The Hong Kong University of Science and Technology",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27860"
+    },
+    "summary": "A frozen vision-language model reflects on past observations, actions and outcomes, extracts lessons from successes and failures, and reuses them for later decisions. It also learns in context from video demonstrations. On RoboDojo it improves weighted average task score by 5.8 points over PyRUA-Lean. Video adds 10.15 points after five iterations. Model parameters stay fixed.",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "pear-go",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+    "org": "National University of Singapore",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29072",
+      "code": "https://github.com/czg1225/PEAR-Go"
+    },
+    "repo": "czg1225/PEAR-Go",
+    "summary": "Post-training method for robot-use agents built on general-purpose reasoning models. It combines Atomic-Task Training, a Thinking Allowance Reward and Action-aware Context Dropping. On LIBERO it cuts training cost by over 80% and inference token cost by 78%, and raises success from 73.4% to 76.5%. On zero-shot RoboLab success rises from 20.4% to 26.8%.",
+    "added": "2026-12-18"
   }
 ]
