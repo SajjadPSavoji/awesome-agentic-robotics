@@ -4383,5 +4383,53 @@
     "repo": "mll-lab-nu/embodied-first-exam-realworld",
     "summary": "Protocol and SOP-backed tasks for running Embodied First Exam on real robots. Within a time limit, an AI coding agent such as Claude Code or Codex writes its own program and controls the robot through an HTTP API. A lab supplies one robot driver file. The same tasks run in simulation in the Embodied First Exam repo.",
     "added": "2026-12-20"
+  },
+  {
+    "id": "episodic-to-continual-robot-use-agents",
+    "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+    "authors": "Chenxin Ma, Xin Liu, Hao Jing, Zhihao Zhang, et al.",
+    "org": "Beihang University; Beijing Institute for General Artificial Intelligence",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31068"
+    },
+    "summary": "Proposes a persistent agent-robot runtime for tool-using robot-use agents, with shared spatial access, proactive coordination and evidence-backed memory. Across three scenes with eight sequential tasks each, completion rises from 91.7% to 99.2%, with responses cut by 62.3%, tokens by 77.9% and travel by 27.5% versus conventional tool use.",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "astrabrain-agent",
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "authors": "Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30173"
+    },
+    "summary": "Real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness and five invariants. System 1 handles live speech and safety stops, System 2 manages the role asynchronously. Foundation models are held fixed across comparisons. Reports stable extended on-robot runs, ablations, and a minimal-pair benchmark for proactive social interaction.",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "aurorua",
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "authors": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, et al.",
+    "org": "S-Lab, Nanyang Technological University; ACE Robotics",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31345",
+      "project": "https://auro-rua.github.io/"
+    },
+    "summary": "Robot-use agent built from a VLM with a complementary toolset harness and reflective fine-tuning (ReF²T), which self-trains on mistake-recovery trajectories. Trained in LIBERO simulation, it reaches 80.9% success on all four LIBERO-PRO suites. It generalizes on ManiSkill3 and to real AgileX Piper setups, and runs 5-50× faster than prior methods.",
+    "added": "2026-12-21"
   }
 ]
