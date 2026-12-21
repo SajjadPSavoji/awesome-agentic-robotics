@@ -4336,5 +4336,52 @@
     "repo": "mll-lab-nu/RoboARC",
     "summary": "Benchmark of 90 physical-puzzle manipulation tasks under spatial constraints, run on three robots in MuJoCo. Each task has a Privileged and a Standard regime. The release includes benchmark tasks, simulator source, an image recipe and agent runs on Hugging Face. It is a suite of the Embodied First Exam.",
     "added": "2026-12-19"
+  },
+  {
+    "id": "interharness",
+    "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+    "authors": "Yufei Zhu, Runyi Yu, Yinhuai Wang, Xingyu Chen, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29980"
+    },
+    "summary": "A simulation harness where a coding agent writes programs over a growing skill library to synthesize humanoid loco-manipulation data. A vision-language critic reviews rollouts and the agent turns critiques into checks. The agent wrote over 60 task programs for G1 and H2 and produced over 70 h of checked G1 data. Hand-object penetration drops from 30-47% to under 1% of frames.",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "edgerunner-targeted-rl-agentic-programmatic-exploration",
+    "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+    "authors": "Bowen Li, Ziyong Ma, Matteo Merler, Yichao Liang, et al.",
+    "org": "Carnegie Mellon University",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29497"
+    },
+    "summary": "EdgeRunner is an agentic system where an LLM coding agent uses programmatic exploration to build a graph of candidate sub-MDPs. It then generates RL training environments for unresolved gaps and composes the resulting skills. On two simulated tasks, a tabletop arm and a Unitree G1 humanoid, it matches or beats a human expert. Sim-to-real transfer is shown on a loco-manipulation task.",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "embodied-first-exam-realworld",
+    "title": "mll-lab-nu/embodied-first-exam-realworld",
+    "authors": "mll-lab-nu",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "bench",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mll-lab-nu/embodied-first-exam-realworld"
+    },
+    "repo": "mll-lab-nu/embodied-first-exam-realworld",
+    "summary": "Protocol and SOP-backed tasks for running Embodied First Exam on real robots. Within a time limit, an AI coding agent such as Claude Code or Codex writes its own program and controls the robot through an HTTP API. A lab supplies one robot driver file. The same tasks run in simulation in the Embodied First Exam repo.",
+    "added": "2026-12-20"
   }
 ]
