@@ -4431,5 +4431,182 @@
     },
     "summary": "Robot-use agent built from a VLM with a complementary toolset harness and reflective fine-tuning (ReF²T), which self-trains on mistake-recovery trajectories. Trained in LIBERO simulation, it reaches 80.9% success on all four LIBERO-PRO suites. It generalizes on ManiSkill3 and to real AgileX Piper setups, and runs 5-50× faster than prior methods.",
     "added": "2026-12-21"
+  },
+  {
+    "id": "dexwla-agentic-dexterous-manipulation",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "authors": "Sharpa, Shuai Chen, Yiming Chen, Yiyang Chen, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35449",
+      "project": "https://dexwla.github.io"
+    },
+    "summary": "Two-level architecture: a general VLM for semantic reasoning plus a Dexterous World-Language-Action model for reactive control, linked by an agentic harness with a critic. In a puzzle game with external disturbances it completes 92.1% of puzzles vs 55.6% for a Code as Policy baseline. Real-world platform runs at 25 Hz.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "robonemesis",
+    "title": "RoboNemesis: Active Testing of Agentic Robotics",
+    "authors": "Cunjun Yu, Yuyao Liu, Anxing Xiao, Yiqing Xu, et al.",
+    "org": "NVIDIA Research",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35259",
+      "project": "https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/"
+    },
+    "summary": "Active testing system where a coding agent inspects a robot program and its rollouts, builds valid failing instances, and an independent solver validates them. In preliminary experiments on LIBERO-Plus and KinDER, it breaks most programs that have 100% success; failures rarely transfer across programs.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "simon-agentic-humanoid-motion",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "authors": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35514",
+      "project": "https://simon-agentic-humanoid.github.io/"
+    },
+    "summary": "SIMON uses coding agents to write 50 Hz whole-body motion programs, verify them with a physical tracker, diagnose failures and distill skills without weight updates. It solves 98.4% of 1,856 simulated scenes in one session, vs 76.5% for a learned-walking agent. Reaches 48.3% on 40-task HumanoidDojo.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "labatlas",
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "authors": "Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35038",
+      "code": "https://github.com/CSU-JPG/LabAtlas"
+    },
+    "repo": "CSU-JPG/LabAtlas",
+    "summary": "LabAtlas is a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines with diverse robots. Eight frontier coding agents were evaluated; the leading system completes 57.8% of protocols (26 of 45). 29.6% of trials meeting object-handling and apparatus-control criteria lack a required observation.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "unisis",
+    "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+    "authors": "Yongzheng Lai, Tao Wang, Kaiyuan Liu, Hengyu Zhang, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34431",
+      "code": "https://github.com/unisis-lab/unisis"
+    },
+    "repo": "unisis-lab/unisis",
+    "summary": "Open-source platform for coding agents and robotics researchers with a shared Python API, a JSON command line and five domain skills. In a Franka reaching test, final end-effector positions differed by at most 0.17 mm across Genesis, MuJoCo and Newton. SolverSteel cut arm tracking RMSE by 24.4% vs SolverXPBD on Newton.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "prime-robotic-problem-solving-rl",
+    "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+    "authors": "Xiaowen Qiu, Qinhong Zhou, Diyi Hu, Keyue Jiang, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33800",
+      "project": "https://umass-embodied-agi.github.io/PRIME/"
+    },
+    "summary": "PRIME trains an open-weight 27B VLM with multi-turn RL, using binary success rewards, to write and execute Python for robot control across 512 procedural environments. It reaches 1.8-5.6x the base model's zero-shot success on four held-out benchmarks (56.5% on LIBERO). On a real xArm7 it achieves 92% vs 28% for the base model.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "codemotion-humanoid-data-generation",
+    "title": "CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors",
+    "authors": "Hyun Bin Kim, Xinying Guo, Zhe Li, Xichen Yuan, et al.",
+    "date": "2026-12-19",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32134"
+    },
+    "summary": "An LLM coding agent splits a task into sub-tasks, prompts a human-motion model, searches for contacts, and writes a program on a whole-body tracker; successful episodes become training data. On SIMPLE and LocoManiLab, policies trained on this data match or outperform policies trained on the same number of teleoperated episodes.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "holoagent-1",
+    "title": "HoloAgent-1 Technical Report",
+    "authors": "Xiaolin Zhou, Tingyang Xiao, Pengna Li, Jialiang Han, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35204"
+    },
+    "summary": "Robot-Use Agent framework with shared tools and a harness for navigation and manipulation, with multi-robot coordination. On the 2,100-episode RoboDojo benchmark it raises the five-dimension mean success rate from 41.72% to 51.18% over standalone HWM-0. Reaches 93% on R2R-CE Rand100. Real-world laundry workflow with five robots.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "liverua",
+    "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+    "authors": "Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yusong Hu, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34811",
+      "code": "https://github.com/boss-server-ops/LiveRUA",
+      "model": "https://huggingface.co/heart666888/LiveRUA-JoyAI-VL-8B-LoRA"
+    },
+    "repo": "boss-server-ops/LiveRUA",
+    "summary": "Asynchronous three-loop framework pairing a frozen planner with a LoRA telemetry monitor and a soft-settle harness, for VLM robot-use agents. On 40 LIBERO-Live tasks it holds 0.0% false-positive rate and reaches 54.2% shift and 55.8% 3D goal-switch success. Real-robot: 100% interrupt success over 90 trials.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "treeharness",
+    "title": "TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement",
+    "authors": "Jinfan Liu, Pei Liu, Shikun Huang, Yuru Wang, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34417"
+    },
+    "summary": "A harness that decomposes tasks into Task, Subtask, Manipulation and Step, and attributes failures to a layer, with search trees reused as experience. On RoboCasa365 with a frozen world action model it reaches 78.7% on the official protocol and 75.6% in unseen kitchens, above the policy alone and other agent harnesses.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "infinirua",
+    "title": "InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use",
+    "authors": "Yihan Xia, Lele Geng, Zibin Lin, Deen Ma, et al.",
+    "date": "2026-12-20",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32891"
+    },
+    "summary": "A runtime that separates working memory from completed-task history and summarizes older records in the background for a robot-use agent. In ten-hour LIBERO sessions both hierarchical configurations solved 56 of the first 80 matched instances vs 49 for flat ones. It used 13.4% fewer logical tokens per success than Flat APEC.",
+    "added": "2026-12-22"
   }
 ]
