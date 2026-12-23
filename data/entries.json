@@ -4608,5 +4608,101 @@
     },
     "summary": "A runtime that separates working memory from completed-task history and summarizes older records in the background for a robot-use agent. In ten-hour LIBERO sessions both hierarchical configurations solved 56 of the first 80 matched instances vs 49 for flat ones. It used 13.4% fewer logical tokens per success than Flat APEC.",
     "added": "2026-12-22"
+  },
+  {
+    "id": "agentic-robotic-ultrasound-llm-coding-agent",
+    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "authors": "Joonho Seo, Seongbo Shim, Deokgi Jeong",
+    "org": "Korea Institute of Machinery and Materials",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37225"
+    },
+    "summary": "A general-purpose coding agent with shell access, a device description, safety rules and natural-language instructions writes perception, calibration and force-control code for robotic ultrasound. On an upper-abdominal phantom, it met the success criteria in 12 of 15 runs (80%) across three tasks. Approved procedures accumulate in a skill plugin.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "body-of-thought-botbench",
+    "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+    "authors": "Bowen Li, Ziyong Ma, Yifan Lin, Jonathan Li, et al.",
+    "org": "Carnegie Mellon University",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "bench",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37604"
+    },
+    "summary": "BoTBench has 20 humanoid task domains with coupled spatial, geometric and dynamic constraints, non-prehensile manipulation and tool use. Coding agents are evaluated under a fixed budget with varying access to tools, abstractions and simulator source. BoTSys, a ROS2 stack for the Unitree G1, uses real-world feedback for iterative refinement on hardware.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "agendexgrasp",
+    "title": "AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills",
+    "authors": "Xin Fei, Yuhong Chen, Jiawei Li, Yijie Liao, et al.",
+    "org": "National University of Singapore",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37328"
+    },
+    "summary": "A coding agent builds a library of closed-loop code policies for dexterous grasping through iterative code generation and simulation feedback. Geometry-conditioned policies are reported to generalize zero-shot to unseen hands, arms and mounting configurations, with optional few-shot adaptation. The paper includes a comparison with learning-based methods and real-world experiments.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "tempoplan",
+    "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
+    "authors": "Zhe Liu, Huanbo Jin, Mingjian Luo, Zhe Wang, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36513",
+      "project": "https://github.com/hbhuiyou/TempoPlan"
+    },
+    "summary": "A high-capability coding agent synthesizes task programs through simulation feedback. The first passing program is frozen, and lower-cost agents execute it on held-out layouts. On 11 tasks across LabUtopia, AutoBio and Pipette, GPT-6-luna (high) and DeepSeek4.1-Flash (high) reach macro-average success of 50.8% and 72.0%.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "touchicl",
+    "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+    "authors": "Jiawen Wen, Yichi Zhang, Xidong Zhang, Xuewei Huang, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37035",
+      "project": "https://jeffry-wen.github.io/TouchICL-Project-Page/"
+    },
+    "summary": "A training-free framework for VLM robot-use agents that builds contact-aware tactile demonstration context, adapts action granularity, and interrupts on tactile anomalies using a self-evolving skill library. Evaluated on GPT-6 Astra across UniVTAC, OpenViTac, TacMind and real-world tasks, it outperforms tactile in-context learning baselines.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "forceduplex",
+    "title": "ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting",
+    "authors": "Wangyu Sun, Shuai Li, Yuhua Zheng, Naimeng Cang, et al.",
+    "org": "Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36391"
+    },
+    "summary": "A VLM steers a fast local controller through versioned, revocable commands while language, vision and force feedback enter the same context. Across 432 paired MuJoCo tasks, full ForceDuplex achieves 90.0% completion versus 38.9% for a half-duplex agent and 49.3% for an admittance baseline. A UR5 hardware trial is included.",
+    "added": "2026-12-23"
   }
 ]
