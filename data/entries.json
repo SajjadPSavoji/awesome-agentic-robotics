@@ -4736,5 +4736,36 @@
     },
     "summary": "An agentic simulator in which coding agents build worlds, add physics, calibrate against measurements and develop policies. It has three environment suites (Litchi-Pangea, Litchi-Agora, Litchi-Forge) on the LitchiCore engine. Over 75 tasks, the share needing a new solver fell from 68% to 24%. Sim-trained policies succeeded in 30/30, 19/20 and 8/10 held-out real-world trials.",
     "added": "2026-12-23"
+  },
+  {
+    "id": "openxnav",
+    "title": "OpenXNav: A Generalist Physical Agent for Any Open-World Navigation",
+    "authors": "Han Zheng, Zhe Chen, Yijian Li, Guli Zhang, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39195",
+      "project": "https://zyt-aim.github.io/OpenXNav"
+    },
+    "summary": "A generalist physical agent for open-world navigation. It uses a history of panoramic views and robot poses as context, queries digital maps and guides motion through pixel goals. Across 16 field trials totalling 5.270 km, it completed a 1.723-km indoor-outdoor meal delivery, among other tasks.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "skim-selective-key-information-management",
+    "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+    "authors": "Jiaji Rao, Shengbang Liu, Yixian Zhang, Xinyu Shi, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39037"
+    },
+    "summary": "SKIM scores visual observations, textual plans, action feedback and experience memory to build compact decision states for frozen embodied agents. In simulation it cuts input tokens by 53.0% and latency by 24.4% and raises average success by 8.3 points. Real-world success rises from 58.3% to 71.7%.",
+    "added": "2026-12-24"
   }
 ]
