@@ -4704,5 +4704,37 @@
     },
     "summary": "A VLM steers a fast local controller through versioned, revocable commands while language, vision and force feedback enter the same context. Across 432 paired MuJoCo tasks, full ForceDuplex achieves 90.0% completion versus 38.9% for a half-duplex agent and 49.3% for an admittance baseline. A UR5 hardware trial is included.",
     "added": "2026-12-23"
+  },
+  {
+    "id": "worldrua-zero-shot-robot-use-agents",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "authors": "Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38306",
+      "project": "https://wuro-ai.github.io/WorldRUA/"
+    },
+    "summary": "A robot-use agent in which an off-the-shelf language-model agent grows a foveated, persistent world model. It rehearses each program there and runs only certified steps on the robot. It succeeds in 90.6% of RoboTwin 2.0 episodes versus 85.0% for the strongest robot-use agent. On a real dual-arm robot it completes 8 of 12 trials versus 5.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "litchi-multiscale-agentic-simulator",
+    "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+    "authors": "Wanqi Zhong, Tianyu Xin, Jiankun Zhong, Haoran Liao, et al.",
+    "org": "Litchi AI Team",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "data",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38163"
+    },
+    "summary": "An agentic simulator in which coding agents build worlds, add physics, calibrate against measurements and develop policies. It has three environment suites (Litchi-Pangea, Litchi-Agora, Litchi-Forge) on the LitchiCore engine. Over 75 tasks, the share needing a new solver fell from 68% to 24%. Sim-trained policies succeeded in 30/30, 19/20 and 8/10 held-out real-world trials.",
+    "added": "2026-12-23"
   }
 ]
