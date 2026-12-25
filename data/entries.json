@@ -4767,5 +4767,71 @@
     },
     "summary": "SKIM scores visual observations, textual plans, action feedback and experience memory to build compact decision states for frozen embodied agents. In simulation it cuts input tokens by 53.0% and latency by 24.4% and raises average success by 8.3 points. Real-world success rises from 58.3% to 71.7%.",
     "added": "2026-12-24"
+  },
+  {
+    "id": "looprua",
+    "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
+    "authors": "Jiaming Wang",
+    "org": "Dexmate and National University of Singapore",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40549"
+    },
+    "summary": "A coding agent with fixed weights improves a robot program, its tools and its memory through recursive self-improvement. It tests hypotheses on simulated robots under human supervision. Task: two mobile manipulators dress a seated manikin in a T-shirt. It won Phase 1 of ICRA 2027 PhyRC, with the full 50 points on every hidden layout at 0.39 points per second, against 0.16 for the only other team with full points.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "rua-r1",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al.",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41437",
+      "project": "https://rua-r1.github.io",
+      "code": "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1",
+      "model": "https://huggingface.co/RLinf/RUA-R1"
+    },
+    "summary": "A generalist robot-use agent trained from Qwen3.8-27B by online RL across 13,890 scenarios, seven simulators and ten embodiments, using RUA-Harness and DAGPO. It reaches 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120 and RoboTwin 2.0 (+60.1 points over the base model). It transfers zero-shot to four physical robot platforms, matching GPT-6 Astra in paired trials.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "stars-disassembly",
+    "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+    "authors": "Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang, et al.",
+    "org": "Texas A&M University",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40330"
+    },
+    "summary": "A staged agentic system for motherboard disassembly on a real robot without simulation. GPT-6.2 Astra writes and recursively revises a library of notes and code routines, and code-based skills come from one human demonstration. Start-pose approach succeeds in 100% on the source board and 64.6% on five unseen boards, using 50% fewer tokens per successful task than direct control.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "obs2act",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "authors": "Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, et al.",
+    "org": "Institute of Trustworthy Embodied AI, Fudan University",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "force",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40783"
+    },
+    "summary": "A co-evolution framework with a text memory for task strategies and validated executable perception tools, linked by a shared Blackboard. Across three real-robot tasks, three co-evolution rounds raise overall success by 40 percentage points and cut amortized tokens per successful trial by 44.3% against a text-memory baseline. Frozen stores raise Qwen3.8 Flash Next success by 60 points on contact-rich insertion.",
+    "added": "2026-12-25"
   }
 ]
