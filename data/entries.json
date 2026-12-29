@@ -4427,10 +4427,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2612.31345",
-      "project": "https://auro-rua.github.io/"
+      "project": "https://auro-rua.github.io/",
+      "code": "https://github.com/ruili3/auro-rua"
     },
     "summary": "Robot-use agent built from a VLM with a complementary toolset harness and reflective fine-tuning (ReF²T), which self-trains on mistake-recovery trajectories. Trained in LIBERO simulation, it reaches 80.9% success on all four LIBERO-PRO suites. It generalizes on ManiSkill3 and to real AgileX Piper setups, and runs 5-50× faster than prior methods.",
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "repo": "ruili3/auro-rua"
   },
   {
     "id": "dexwla-agentic-dexterous-manipulation",
@@ -4716,10 +4718,12 @@
     "evidence": "preprint",
     "links": {
       "paper": "https://arxiv.org/abs/2612.38306",
-      "project": "https://wuro-ai.github.io/WorldRUA/"
+      "project": "https://wuro-ai.github.io/WorldRUA/",
+      "code": "https://github.com/WURO-AI/WorldRUA"
     },
     "summary": "A robot-use agent in which an off-the-shelf language-model agent grows a foveated, persistent world model. It rehearses each program there and runs only certified steps on the robot. It succeeds in 90.6% of RoboTwin 2.0 episodes versus 85.0% for the strongest robot-use agent. On a real dual-arm robot it completes 8 of 12 trials versus 5.",
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "repo": "WURO-AI/WorldRUA"
   },
   {
     "id": "litchi-multiscale-agentic-simulator",
