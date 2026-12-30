@@ -4937,5 +4937,38 @@
     },
     "summary": "A benchmark of 75 ladder maps, 68 worlds and nine robot embodiments for measuring the map-to-world gap in VLM navigation. An agentic harness using the Model Context Protocol gives every model the same atomic tools. Across 1,120 episodes, success falls from 90% on M1 to 52% on M5, and returns to 98% when the model is told its map position.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "code-guided-policy-learning",
+    "title": "Code-Guided Policy Learning",
+    "authors": "Yaoyutong Shen, Di Wu, Dongchen Zheng, Jiahui Chen, et al.",
+    "org": "The University of Hong Kong",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46251",
+      "project": "https://yutong021.github.io/CGPL"
+    },
+    "summary": "Coding agents write closed-loop programmatic teachers using privileged simulator states. These teachers supervise RGB policies through on-policy distillation, and agents revise the teacher programs after diagnosing student failures. Reported success is 98.4% on DexJoCo and 94.4% on EmbodiedSWE, with zero-shot sim-to-real transfer on three real manipulation tasks.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "recursive-sim-to-real",
+    "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+    "authors": "Hanjiang Hu, Silong Yong, Cheng Yang, Menglei Chai, et al.",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46234",
+      "post": "https://persimlabs.ai/blog/announcement/#closing-loop"
+    },
+    "summary": "LLM coding agents run a loop that alternates safe residual RL in simulation with re-fitting simulator physics to real robot runs. On a bimanual robot with two 20-DoF hands, Turkish March goes from 245 note errors to none. A code-as-policy baseline gets no lower than 38 errors in 22 versions.",
+    "added": "2026-12-30"
   }
 ]
