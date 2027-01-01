@@ -5063,5 +5063,85 @@
     },
     "summary": "RoboDB cleans and indexes robot episodes from more than 11K Hugging Face datasets. A robot-use agent queries it with the task instruction and a scene photo, selects retrieved episodes from other robots, and reasons about transfer. On real-world SO-101 arm tasks, success rises from 47% to 67% and mean progress from 70 to 84.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "graspprog-agent-tuned-grasp-programs",
+    "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+    "authors": "Srinivas Kantha Reddy, Avinash Siravuru, Karthik Desingh",
+    "org": "University of Minnesota Twin Cities",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "vs",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50692",
+      "project": "https://rpm-lab-umn.github.io/graspprog/"
+    },
+    "summary": "A coding agent writes GraspProg, a neural-network-free grasp program (about 140 tuned parameters) that fits superquadrics and ranks antipodal grasps. It is compared with the learned GraspGen. On FetchBench clutter fetching it succeeds on 58.0% of tasks against 53.4%. It is level with GraspGen on a real robot (25 placements). The agent-written SuperQProg reaches IoU 0.843 against 0.718 for SuperFlex.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "taskjev-streaming-execution-monitoring",
+    "title": "TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents",
+    "authors": "Jingqiu Wu, Lei Yao, Yirui Zhou, Lap-Pui Chau et al.",
+    "org": "The Hong Kong Polytechnic University",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50648"
+    },
+    "summary": "TaskJev is a streaming verifier that scores continued execution, subgoal completion and failure from visual history. It replaces periodic VLM monitoring in a hierarchical robotic agent. It was tested on three simulation benchmarks and reduced VLM calls. On an AgileX Piper arm it gave a 58.3% relative success-rate improvement over periodic VLM monitoring.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "dextactile-harness",
+    "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+    "authors": "Shuaijie Li, Zezhi Liu, Jiaxing Yin, Hanqian Luo et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "icl",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50100"
+    },
+    "summary": "A framework for visuotactile in-context learning with closed-source multimodal agents. An offline agent turns demonstrations into a task package of instructions, references and tools, and an online agent uses it to interpret live tactile feedback. It reaches 88.5% success on 78 Bench2Dex episodes against 25.6% reported for RoboRSI. On 220 DexJoCo2 episodes it scores 90.5% against 87.3% for visual in-context learning.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "neso-flash-thinker-actor-robot-use-agent",
+    "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+    "authors": "Pengchong Qiao, Kehan Li, Zesen Cheng, Minghao Zhu et al.",
+    "org": "MolinX Team",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49170"
+    },
+    "summary": "Neso-Flash is a robot-use agent in which a Thinker agent spawns an Actor subagent for one subtask at a time. It is trained from Neso-27B with hierarchical reinforcement learning. On LIBERO it gives 4.17x higher action throughput than Neso-27B, 79.1% fewer tokens per action and a 2.18x wall-clock speedup on successful episodes.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "duorua-full-duplex-human-robot-interaction",
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "authors": "Yicheng Shi, Zhe Wu, Shiyuan Dong, Jianrong Cai et al.",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "methods",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46803",
+      "project": "https://wire-byte.github.io/DuoRUA/"
+    },
+    "summary": "DuoRUA is a full-duplex robot-use agent that turns a request into a list of steps and announces each step before carrying it out, while listening for interruptions. Tested with simulated people in LIBERO and RoboTwin: announcing the next step raises on-time success from 67.8% to 85.8% when the first choice is wrong. When the person changes the step in progress, it raises success from 37.5% to 86.0%.",
+    "added": "2027-01-01"
   }
 ]
